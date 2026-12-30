@@ -1107,6 +1107,457 @@ body.atCover #app>header {text-shadow:none}
 .largePhoto header span{min-width:0;overflow-wrap:anywhere;line-height:1.4}
 .largePhoto header button{flex-shrink:0}
 @media(max-width:365px){.largePhoto header span{font-size:13px;letter-spacing:0}}
+</style><style>/* Keep the original V6.1 photo framing still until the guest chooses playback. */
+#home .hero-slides .scene{transform:none;transition:opacity .65s ease}
+dialog img{max-width:100%}
+#home .quickLinks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:18px 0 22px;background:#fff;color:#282928;border-block:1px solid #163e3c1c}
+#home .quickLinks button{display:flex;justify-content:center;align-items:center;flex-direction:column;gap:7px;min-height:74px;letter-spacing:.025em;border:0;padding:0;color:inherit;font:400 14px/1.4 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif}
+#home .quickLinks svg{width:36px;height:36px}
+#home .quickLinks span{font:inherit;letter-spacing:.025em;color:inherit;margin:0}
+#home .below-cover{padding:0 5.2% 32px}
+#home .below-cover section{margin:36px 0 0;padding:0;border:0}
+#home .below-cover .chapter{display:flex;align-items:flex-end;justify-content:space-between;gap:8px;margin-bottom:16px}
+#home .below-cover .over{color:#936b3d;display:block;font:10.5px/1.4 Georgia,serif;letter-spacing:.19em}
+#home .below-cover h2{color:#153b38;margin:4px 0 0;font:600 24px/1.35 var(--serif);letter-spacing:.04em}
+#home .below-cover button{background:none;appearance:none;padding:0;border:0;cursor:pointer}
+#home .below-cover .text-link{display:flex;align-items:center;gap:4px;font-size:12.5px;color:#386c65;min-height:31px}
+#home .below-cover .promo{color:white;display:block;position:relative;isolation:isolate;overflow:hidden}
+#home .below-cover .promo img{position:absolute;inset:0;height:100%;width:100%;object-fit:cover;z-index:-2}
+#home .below-cover .promo:before{content:'';position:absolute;inset:0;background:linear-gradient(transparent 24%,#0a282b06 38%,#042b30b8 100%);z-index:-1}
+#home .below-cover .promo.wide{aspect-ratio:1.45;width:100%}
+#home .below-cover .promo span{position:absolute;bottom:17px;left:16px;right:16px;display:flex;align-items:center;justify-content:space-between;font:600 18px var(--serif)}
+#home .below-cover .double{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+#home .below-cover .double button{aspect-ratio:.8}
+@media(max-width:359px){
+ #home .quickLinks button{font-size:13px;min-height:66px;gap:6px}
+ #home .quickLinks svg{width:32px;height:32px}
+}
+@media(max-height:625px){
+ #home .luxehero{height:max(355px,calc(100svh - var(--tripH) - var(--dock)))}
+ #home .hero h1{font-size:32px;margin-block:7px}
+ #home .hero p{font-size:13px}
+ #home .hero-en{margin-top:5px;font-size:9px}
+ #home .hero-kicker{font-size:11px}
+ #home .hero-copy{bottom:57px}
+ #home .hero-actions{margin-top:13px}
+ #home .hero-actions button{min-height:38px;font-size:13px;padding-block:8px}
+ #home .hero-bottom{bottom:6px}
+}
+</style><style>.deck61{position:relative;isolation:isolate;overflow:hidden;background:#dfe5df;aspect-ratio:1.78;user-select:none}
+.deck61 .open61{touch-action:pan-y pinch-zoom;cursor:pointer;width:100%;height:100%;appearance:none;background:none;display:block;border:0;margin:0;padding:0;overflow:hidden;position:relative;text-align:left;-webkit-touch-callout:none}
+.deck61 .open61:active{opacity:1}
+.deck61 .open61 img,.deck61 .open61:hover img{position:absolute;inset:0;height:100%;width:100%;object-fit:cover;display:block;pointer-events:none;transform:none;transition:none}
+.deck61 .legend61{position:absolute;inset:auto 0 0;display:flex;align-items:flex-end;justify-content:space-between;padding:43px 14px 14px;gap:8px;background:linear-gradient(transparent,#04191f12 12%,#081f24a8 100%);pointer-events:none;color:white;line-height:1.33;font-family:-apple-system,"PingFang SC",sans-serif}
+.legend61>div{display:flex;align-items:center;min-width:0}
+.legend61 b,.legend61 em{font-weight:400;font-size:11.5px;font-style:normal;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 1px 3px #04121d4d}
+.legend61 b{flex-shrink:0;max-width:100%;letter-spacing:.05em}
+.legend61 em:not(:empty){margin-left:9px;padding-left:9px;border-left:1px solid #fffc;opacity:.94;line-height:1.12}
+.legend61 output{font:500 12px/1.3 Georgia,serif;letter-spacing:1.1px;white-space:nowrap;color:#fff;text-shadow:0 1px 3px #04121d4d}
+.deck61 .turn61{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:52px;padding:0;border:0;background:transparent;color:#fff;display:grid;place-items:center;cursor:pointer}
+.deck61 .turn61:before{content:"";position:absolute;inset:10px 6px;border-radius:50%;background:#0c242735;transition:background .18s}
+.deck61 .turn61:hover:before{background:#0c242765}
+.deck61 .turn61 svg{display:block;width:20px;height:20px;position:relative;filter:drop-shadow(0 1px 2px #001b2480)}
+.deck61 .turn61[data-step61="-1"]{left:3px}
+.deck61 .turn61[data-step61="-1"] svg{transform:rotate(180deg)}
+.deck61 .turn61[data-step61="1"]{right:3px}
+.deck61 .progress61{pointer-events:none;position:absolute;left:14px;right:14px;bottom:7px;display:flex;gap:4px}
+.deck61 .progress61 i{height:2px;flex:1;background:#fff5}
+.deck61 .progress61 i.on{background:#fff}
+.deck61 button:focus-visible{outline:2px solid #c49649;outline-offset:-3px}
+@media(max-width:360px){.deck61 .legend61{padding-inline:10px}.legend61 b,.legend61 em{font-size:10.5px}.legend61 em:not(:empty){margin-left:6px;padding-left:6px}.deck61 .progress61{left:10px;right:10px}}
+
+/* Use the same pine, sand and brass palette as the original cover. */
+#rooms .stay-line{background:#e8ede6;border:0;border-left:2px solid #a08b62;padding:10px 13px}
+#rooms .stay-line>span:last-child{font-size:12.5px}
+#rooms .stay-line>span:first-child{line-height:1.5}
+#rooms .select-top{padding-top:18px}
+#rooms .browse button:not(.finder-start){padding-block:11px}
+#rooms .count-line{min-height:41px}
+#rooms #roomTabs{padding-top:13px;gap:6px}
+#rooms #roomTabs .tab{min-height:35px;line-height:18px;padding-block:6px}
+#roomList .listing{border:0;background:#fffefb;box-shadow:0 0 0 1px #123b3812,0 6px 17px -12px #123b3833;margin-bottom:22px}
+#roomList .listing-body{padding:11px 15px 13px}
+#roomList .wing{font-family:var(--serif);font-size:14px;letter-spacing:.065em;color:#80603b}
+#roomList .room-name{display:block;color:#133f3b;font-family:var(--serif);font-weight:600;letter-spacing:.015em;font-size:20px;line-height:1.4;margin:3px 0 4px}
+#roomList .roomFacts{line-height:1.5;color:#415e59;font-size:13px;margin-bottom:4px}
+#roomList .feature61{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}
+#roomList .feature61 span{background:#eaf0e9;color:#375d53;font-size:11.5px;line-height:1.4;letter-spacing:.04em;padding:3px 8px}
+#roomList .feature61 span:nth-child(even){background:#f4f0e7;color:#765932}
+#roomList .card-actions{margin-top:12px;padding-top:10px}
+#roomList .card-actions .ask{min-height:38px}
+#roomList .compare-toggle[aria-pressed=true]{background:#e4ece6;border-color:#cfdbd3}
+#compare51 tr.sight61>td{vertical-align:top;padding:7px 3px}
+#compare51 tr.sight61 .compare-photo61{display:grid;width:100%;padding:0;gap:4px;position:relative;overflow:hidden}
+#compare51 .compare-photo61 img{width:100%;aspect-ratio:1.45;display:block;object-fit:cover}
+#compare51 .compare-photo61 span{font:400 10.5px/1.4 -apple-system,"PingFang SC",sans-serif}
+#compare51 .noPic61{display:block;font-size:12px;background:#f3f0e8;padding:16px 2px}
+#compare51 .sight61 th{vertical-align:middle}
+#compare51 tr>:not(:first-child){padding-block:7px}
+#compare51 h2{margin-bottom:10px}
+#compare51 .same51 td{font-weight:400}
+#compare51 .diff51 td{font-weight:550}
+@media(max-width:355px){
+ #rooms #roomTabs{gap:4px}#roomList .room-name{font-size:18px}#roomList .listing-body{padding-inline:12px}
+ #compare51 .compare-photo61 span{font-size:9.5px}
+}
+
+.sheet:has(#stay61){max-height:96dvh;scroll-padding-bottom:72px}
+#stay61{
+ --leaf:#153f3e;--wash:#e5ece4;--bronze:#87683e;--row:clamp(37px,5.2dvh,46px);
+ color:var(--leaf);font:14px/1.45 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;
+ font-variant-numeric:tabular-nums
+}
+#stay61 h2{font:600 24px/1.35 var(--serif);margin:0 0 15px;letter-spacing:.045em}
+#stay61 button{padding:0;border:0;border-radius:0;margin:0;min-width:0;cursor:pointer;appearance:none;
+ background:transparent;box-shadow:none;color:inherit;font:inherit;touch-action:manipulation}
+#stay61 button:disabled{color:#b8beb8;opacity:1;cursor:default}
+#stay61 button:focus-visible,#stay61 select:focus-visible{outline:2px solid var(--bronze);outline-offset:-2px}
+#stay61 .cc-cal{padding:0;margin:0;background:none}
+#stay61 .cc-stay,#stay61 .cc-month{display:flex;align-items:center;justify-content:space-between}
+#stay61 .cc-stay{background:#eaeee6;text-align:center;padding-inline:2px}
+#stay61 .cc-stay>span{font-size:12px;color:var(--bronze);padding:0 4px}
+#stay61 .cc-field{display:grid;gap:2px;flex:1;padding:10px 0 8px;text-align:center;border-bottom:2px solid transparent}
+#stay61 .cc-field[aria-pressed=true]{border-color:var(--leaf)}
+#stay61 .cc-field span{font-size:12px;color:#596d67}
+#stay61 .cc-field strong{font-size:17px;font-weight:550;line-height:1.3}
+#stay61 .cc-month{margin:9px 0 0}
+#stay61 .cc-month button{display:grid;place-items:center;width:42px;height:42px}
+#stay61 .cc-month strong{font-size:16px;font-weight:550}
+#stay61 .cc-week,#stay61 .cc-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));text-align:center}
+#stay61 .cc-week{color:#677973;font-size:12px;line-height:30px}
+#stay61 .cc-week span:first-child,#stay61 .cc-week span:last-child{color:var(--bronze)}
+#stay61 .cc-day{position:relative;display:grid;place-items:center;width:100%;height:var(--row);font-size:15px}
+#stay61 .cc-day>span{position:relative;display:grid;place-items:center;width:min(calc(var(--row) - 5px),100%);aspect-ratio:1;border-radius:50%}
+#stay61 .cc-range:before{content:"";position:absolute;inset:4px 0;background:var(--wash)}
+#stay61 .cc-range.cc-from:before{left:50%}
+#stay61 .cc-range.cc-to:before{right:50%}
+#stay61 .cc-from>span,#stay61 .cc-to>span{background:var(--leaf);color:#fffdf6;font-weight:550}
+#stay61 .stay-guests{display:grid;grid-template-columns:1fr 1fr;border-block:1px solid var(--line);padding:13px 0;margin-top:14px}
+#stay61 .stay-guest{display:grid;align-items:center;grid-template-columns:1fr 36px 42px 36px}
+#stay61 .stay-guest:first-child{padding-right:10px}
+#stay61 .stay-guest:last-child{padding-left:10px;border-left:1px solid var(--line)}
+#stay61 .stay-guest button{width:36px;height:38px;line-height:1;position:relative;display:grid;place-items:center;font-size:19px}
+#stay61 .stay-guest button:after{content:"";position:absolute;inset:4px 3px;border:1px solid #c5d1c6;border-radius:50%}
+#stay61 .stay-guest select{width:100%;min-width:0;padding:0;border:0;background:none;color:inherit;font-size:16px;height:38px;appearance:none;
+ text-align:center;text-align-last:center;cursor:pointer;letter-spacing:-.02em}
+#stay61 .stay-hint{margin:12px 0 0;color:#5a6e67;font-size:12px;line-height:1.65}
+#stay61 .stay-actions{position:sticky;bottom:calc(-18px - env(safe-area-inset-bottom,0px));padding:13px 0 calc(15px + env(safe-area-inset-bottom,0px));margin-bottom:calc(-18px - env(safe-area-inset-bottom,0px));background:var(--paper);z-index:1}
+#stay61 .stay-actions .primary{display:block;width:100%;background:var(--leaf);color:#fffefa;height:46px;font-size:15px;letter-spacing:.08em}
+#stay61 .stay-actions .primary:disabled{background:var(--wash);color:#526963}
+@media(hover:hover){
+ #stay61 button.cc-day:hover:not(:disabled):not(.cc-from):not(.cc-to)>span,#stay61 .cc-month button:hover:not(:disabled){background:var(--wash)}
+}
+@media(max-width:365px){
+ #stay61 .stay-guest{grid-template-columns:1fr 31px 38px 31px;font-size:12px}
+ #stay61 .stay-guest:first-child{padding-right:5px}
+ #stay61 .stay-guest:last-child{padding-left:5px}
+ #stay61 .stay-guest button{width:31px;height:36px}
+ #stay61 .stay-guest button:after{inset:4px 1.5px}
+ #stay61 .stay-guest select{height:36px;letter-spacing:-.06em}
+}
+@media(max-height:720px){
+ #stay61{--row:35px}
+ #stay61 h2{font-size:21px;margin-bottom:8px}
+ #stay61 .cc-month{margin-top:3px}
+ #stay61 .cc-month button{height:35px}
+ #stay61 .cc-week{line-height:22px}
+ #stay61 .cc-field{padding-block:5px;gap:0}
+ #stay61 .cc-field strong{font-size:15px}
+ #stay61 .stay-guests{padding:6px 0;margin-top:8px}
+ #stay61 .stay-hint{margin:6px 0 0;font-size:11px;line-height:1.5}
+ #stay61 .stay-actions{padding-block:8px calc(10px + env(safe-area-inset-bottom,0px))}
+ #stay61 .stay-actions .primary{height:42px}
+ .sheet:has(#stay61)>.row{padding-block:3px}
+}
+
+/* Make the photos, directions and time of day lead each section. */
+:is(#guide .g6-top h1,#food .f6-heading h1,#traffic .pageintro h1,#rooms .select-top h1){font-weight:600;letter-spacing:.04em}
+#guide .g6-top h1:before,#food .f6-heading h1:before{display:block;color:#88663e;font:400 10.5px/1.45 Georgia,serif;letter-spacing:.2em;margin-bottom:6px}
+#guide .g6-top h1:before{content:'ISLAND LIFE'}
+#food .f6-heading h1:before{content:'DINING AT XIHUI'}
+#guide .g6-top,#food .f6-heading{align-items:end;padding-top:3px;margin-bottom:16px}
+#guide .g6-choose,#food .f6-nav{gap:5px}
+#guide #g6Who{padding:0 0 12px}
+#guide .g6-cover{height:clamp(154px,46vw,230px)}
+#guide .g6-cover .trip-cover-copy{bottom:18px}
+#guide .g6-cover .trip-cover-copy span{font-size:12px;letter-spacing:.08em}
+#guide .g6-cover .trip-cover-copy h2{letter-spacing:.045em}
+#guide .time-note{background:none;border:0;border-bottom:1px solid var(--line);margin:0 0 16px;padding:4px 0 14px}
+#guide .time-note b{font:600 17px/1.45 var(--serif);letter-spacing:.07em}
+#guide .time-note p{color:#536960;font-size:13px;line-height:1.68}
+#guide .day-tab.chosen{background:#153e3b}
+#guide .route-time>span{color:#835c36;font:500 17px/1.4 Georgia,serif;letter-spacing:.04em}
+#guide .route-check{font-size:12px}
+#guide .route-copy h3{font-family:var(--serif);font-weight:600}
+#traffic .ff-path li h3{font:600 16px/1.5 var(--serif);letter-spacing:.03em}
+#traffic .ff-path li p{font-size:13.5px;line-height:1.65}
+#traffic #modeTabs button{background:none;border:0;border-bottom:1px solid #d8dbd2;color:#45645c;position:relative;min-height:35px}
+#traffic #modeTabs button[aria-pressed=true],#traffic #modeTabs button.on{font-weight:600;color:#153e3b;border-bottom:2px solid #153e3b}
+#traffic .ff-path-group h2{font:600 18px/1.5 var(--serif);letter-spacing:.025em}
+#food .f6-heading h1{font-family:var(--serif)}
+@media(max-width:360px){
+ #guide .g6-choose button,#food .f6-nav button{font-size:13px}
+ #traffic .ff-path-group h2{font-size:16px}
+ #rooms .select-top h1{letter-spacing:0}
+}
+</style><style>/* The hero, caption, dock and strip keep their original heights and photo crop. */
+#home .hero-bottom .home-scroll{display:inline-flex;align-items:center;justify-content:flex-start;width:52px;height:44px;background:transparent;border:0;color:#fffdf4;padding:0}
+#home .home-scroll svg{width:25px;height:25px;opacity:.88;transition:transform .22s}
+#home .home-scroll:hover svg{transform:translateY(3px)}
+#home .hero-actions .solid{padding-inline:15px}
+#home #tripEdit{width:100%;min-height:54px;display:grid;grid-template-columns:auto max-content minmax(24px,1fr) max-content 1fr 10px;gap:clamp(9px,3.4vw,20px);justify-items:start}
+#home #tripEdit .trip-calendar{color:#80603a;width:22px;height:22px;margin-right:1px}
+#home #tripEdit .trip-arrow{color:#516962;width:10px;height:17px}
+#home #tripEdit i{justify-self:stretch;text-align:center;line-height:1.95;font-size:11px}
+#home #tripEdit b{font:500 clamp(13px,3.78vw,16px)/1.5 -apple-system,BlinkMacSystemFont,'PingFang SC',sans-serif;border:0}
+#home #tripEdit .guestInfo{justify-self:center;padding-left:clamp(14px,4vw,30px);margin-left:2px}
+#home .quickLinks{background:#fffefa}
+#home .quickLinks button{color:#213c39}
+#home .below-cover{border-top:1px solid var(--line)}
+#home .below-cover section{margin-top:26px}
+@media(max-width:365px){
+ #home #tripEdit{gap:10px}
+ #home #tripEdit .guestInfo{padding-left:11px}
+ #home #tripEdit .trip-calendar{width:18px}
+ #home .hero-actions .solid{padding-inline:9px;min-width:0}
+}
+@media(max-width:330px){
+ #home #tripEdit{gap:8px}
+ #home #tripEdit .guestInfo{padding-left:9px}
+ #home .hero-actions{gap:14px}
+ #home .hero-actions button{letter-spacing:.03em}
+}
+@media(prefers-reduced-motion:reduce){#home .home-scroll svg{transition:none}}
+</style><style>.confirm61{border:none;color:var(--ink);background:#fffdf7;width:min(88vw,368px);padding:24px;margin:auto;max-height:85svh}
+.confirm61::backdrop{background:#0a282c90}
+.confirm61 p{margin:0 0 17px;color:var(--ink);font:500 18px/1.55 var(--serif)}
+.confirm61>div{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.confirm61 button{width:100%;font-size:14px}
+.copy61 textarea{width:100%;height:min(28svh,260px);font:400 15px/1.65 -apple-system,'PingFang SC',sans-serif;background:#f6f4ed;padding:12px;resize:vertical;border:1px solid #ccd3ca}
+.copy61 small{display:block;color:#50645d;margin:9px 0 20px}
+#modalBody .message{user-select:text;-webkit-user-select:text}
+/* Keep the V6.1 cover image, give the heading and scene controls room to breathe. */
+#home .hero-copy{bottom:clamp(88px,14.3svh,142px)}
+#home .hero-bottom .discover{min-height:44px;letter-spacing:.12em}
+#home .hero-bottom .discover span{font-size:21px}
+@media (max-height:625px){#home .hero-copy{bottom:68px}}
+
+/* The image and the dock share the first viewport. All shortcuts scroll. */
+#home .luxehero{height:calc(100vh - var(--dock));height:calc(100dvh - var(--dock));min-height:350px;background:#0b2329}
+#home .hero-slides .scene{height:100%;object-fit:cover}
+#home .hero:after{background:linear-gradient(180deg,rgba(3,24,32,.58) 0%,rgba(5,28,33,.12) 15%,transparent 29%,rgba(3,29,34,.08) 39%,rgba(7,29,35,.35) 55%,rgba(7,29,35,.68) 77%,rgba(7,29,35,.94) 100%),radial-gradient(ellipse 77% 37% at 8% 67%,#051e2766,transparent)}
+#home .hero-copy{left:7.35%;right:6%;bottom:clamp(96px,14.6dvh,162px)}
+#home .hero .hero-kicker{font-size:12px;letter-spacing:.18em;line-height:1.6;text-shadow:0 1px 6px #061e2490}
+#home .hero h1{font-weight:500;font-size:clamp(35px,min(11.9vw,6dvh),55px);line-height:1.29;letter-spacing:.09em;margin:19px 0 21px}
+#home .hero p{font-size:15px;letter-spacing:.18em}
+#home .hero-en{margin:11px 0 0;font-size:9px;letter-spacing:.27em;color:#f8f3e9;line-height:1.6}
+body.atCover #app>header:after{display:none}
+#home .hero-bottom{left:7.35%;right:5.8%;bottom:clamp(15px,2.85dvh,30px)}
+#home .hero-bottom .discover{font-size:12px;letter-spacing:.13em;gap:10px;min-height:44px}
+#home .hero-bottom .discover span{font:18px Georgia,serif}
+#home .hero-bottom .scene-pause{display:grid;place-items:center;padding:0;font-size:12px;margin-right:6px}
+#home .scene-controls button{width:30px}
+#home .scene-controls button:before{height:1.5px}
+#home .quickLinks{background:#fbfaf5;border-block:0;padding-block:21px 24px}
+#home .quickLinks svg{width:32px;height:32px;stroke-width:2.05}
+#home .quickLinks button{font-size:14px;gap:9px;letter-spacing:.06em;color:#183e3b}
+#home .quickLinks span{letter-spacing:.06em}
+@media(max-width:360px){
+  #home .hero .hero-kicker{font-size:11px}
+  #home .hero p{font-size:14px}
+  #home .hero-en{letter-spacing:.21em}
+  #home .scene-controls button{width:26px}
+  #home .hero-bottom .discover{font-size:11.5px;gap:6px}
+}
+@media(max-height:640px){
+  #home .hero-copy{bottom:74px}
+  #home .hero h1{font-size:34px;margin-block:11px 12px}
+  #home .hero-en{margin-top:6px}
+  #home .hero-bottom{bottom:10px}
+}
+@media(max-height:470px){
+  #home .hero h1{font-size:30px;margin-block:8px}
+  #home .hero-copy{bottom:63px}
+}
+</style><style>/* Refinements scoped to the inner pages, leaving the full-height cover unchanged. */
+body[data-page="service"] #app>header .topTools>.textlink{display:none}
+#rooms,#guide,#food,#traffic,#tips{--mist:#eaece4;--leaf:#173e3a;--bronze:#886939;--hair:rgba(29,65,56,.15)}
+:is(#rooms .select-top,#guide .g6-top,#food .f6-heading,#traffic .pageintro) h1{line-height:1.35;letter-spacing:.045em;text-wrap:balance}
+#rooms .select-top,#rooms .room-shell{padding-inline:5.5%}
+#rooms .select-top{padding-top:21px}
+#rooms .stay-line{border:0;background:#e9ede5;margin:15px 0 7px;padding:11px 14px}
+#rooms .stay-line>span+span{font-weight:500}
+#rooms .browse{border-color:var(--hair)}
+#rooms .browse button:not(.finder-start){padding-block:11px}
+#rooms .browse .finder-start{color:var(--leaf);background:none;min-height:43px;padding:7px 0 7px 6px;letter-spacing:.02em;font-weight:500}
+#rooms .browse .finder-start svg{width:17px;height:17px}
+#rooms #roomTabs{padding-top:12px}
+#rooms .count-line{min-height:42px;color:#516660}
+#rooms .empty .empty-inquiry[hidden],#rooms .room-shell:has(#roomList .empty) .return-top{display:none}
+#rooms .empty{background:transparent;box-shadow:none;border:0}
+#rooms .empty .secondary{max-width:210px}
+#rooms .room-shell:has(.empty) .count-line{position:absolute;clip-path:inset(50%);overflow:hidden;width:1px;height:1px;min-height:0}
+#rooms .room-shell:has(.empty) .empty{margin-top:15px}
+#roomList .listing{background:#fffefa;box-shadow:0 0 0 1px #173b3410}
+#roomList .listing-body{padding:11px 15px 14px}
+#roomList .feature61{margin-top:6px;gap:0;align-items:center}
+#roomList .feature61 span:nth-child(n){background:none;color:#775d37;padding:0;font-size:12px;line-height:1.7}
+#roomList .feature61 span+span::before{content:" · ";padding:0 .35em;color:#926f3e}
+#roomList .compare-toggle{border-width:0;padding-inline:8px}
+#roomList .card-actions{border-color:var(--hair);margin-top:11px}
+#roomList .ask{min-width:90px}
+#rooms #roomTabs,#traffic #cityTabs,#guide #tripTabs,#guide #placeTabs{background:transparent;gap:4px}
+#rooms #roomTabs .tab,#traffic #cityTabs button,#guide #tripTabs button,#guide #placeTabs button{border:0;box-shadow:none;background:var(--mist);color:#35544d;line-height:1.5;letter-spacing:.02em}
+#rooms #roomTabs .tab.on,#traffic #cityTabs button.on,#guide #tripTabs button.on,#guide #placeTabs button.on{background:var(--leaf);color:#fffef6;font-weight:500}
+#traffic #modeTabs,#guide #g6Who,#food .f6-nav{gap:0}
+#traffic #modeTabs button,#guide #g6Who button,#food .f6-nav button{background:none;color:#49645b;border:0;border-bottom:1px solid var(--hair);min-height:39px;position:relative}
+#traffic #modeTabs button.on,#guide #g6Who button.on,#food .f6-nav button.on{color:var(--leaf);font-weight:600;box-shadow:inset 0 -2px var(--leaf);border-bottom-color:transparent}
+#guide .g6-page{padding-top:21px}
+#guide .g6-top,#food .f6-heading{padding-block:0;margin-bottom:17px}
+#guide .g6-top h1:before,#food .f6-heading h1:before,#traffic .pageintro .tiny{color:var(--bronze);font:400 10.5px/1.5 Georgia,serif;letter-spacing:.19em}
+#guide .g6-top>.textlink,#rooms #myDraft,#ff-pickup{font-size:13px;color:#305c55;font-weight:500;text-decoration:none}
+#guide #tripTabs{padding-bottom:6px}
+#guide #g6Who{padding-bottom:14px}
+#guide #tripPlan{background:none}
+#guide .trip-inner{padding:16px 0 10px}
+#guide .time-note{padding:0 0 14px;margin-bottom:15px;border-color:var(--hair)}
+#guide .day-tabs{gap:5px}
+#guide .day-tab:not(.chosen){background:#ecede6;border-color:transparent}
+#guide .day-tab.chosen{border-color:var(--leaf)}
+#guide .day-tab:not(.chosen) small{color:#486359}
+#traffic .pageintro{padding-block:10px 12px}
+#traffic .pageintro h1{margin:3px 0 5px;font-size:clamp(25px,6.7vw,33px)}
+#traffic .ff-options{gap:6px;margin-bottom:15px}
+#traffic .ff-journey{border:none;background:#fffefa;padding:18px 16px 13px}
+#traffic .ff-journey #routeTitle{font:600 18px/1.5 var(--serif);letter-spacing:.03em}
+#traffic .ff-path li:after{background:#90764a;width:7px;height:7px;left:-23px;top:8px}
+#traffic .ff-path li:not(:last-child):before{border-left-color:#d3c8b4}
+#traffic .prep61{border-block:1px solid var(--hair);position:relative;margin:21px 0 12px}
+#traffic .prep61>.textlink,#traffic .prep61>button{position:absolute;right:0;top:5px;min-height:45px}
+#traffic .prep61 .ff-pack{margin:0}
+#traffic .prep61 summary{min-height:55px;margin-right:86px;display:flex;gap:10px;align-items:center;font:600 18px/1.45 var(--serif);cursor:pointer}
+#traffic .prep61 summary::-webkit-details-marker{display:none}
+#traffic .prep61 summary:after{content:"";width:6px;height:6px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:translateY(-1px) rotate(45deg)}
+#traffic .prep61 details[open] summary:after{transform:translateY(2px) rotate(225deg)}
+#traffic .prep61 summary small{color:var(--muted);font:400 12px/1.4 var(--sans,sans-serif)}
+#traffic details[open] #precount61{display:none}
+#food .f6-heading{padding-top:21px;margin-bottom:8px}
+#food .f6-nav button{font-size:14px;min-height:43px}
+#food .f6-main{padding-top:17px}
+#food .f6-hotel .galleryV6 img{aspect-ratio:1.72}
+#food .galleryV6 figcaption{margin-top:4px}
+#food .galleryV6 figcaption button{border:0;height:40px;width:40px;font:400 26px/1 Georgia,serif}
+#food .galleryV6 figcaption button:first-child{text-align:left;padding-left:6px}
+#food .galleryV6 figcaption button:last-child{text-align:right;padding-right:6px}
+#food .f6-hotel .galleryV6{margin-bottom:13px}
+#food .f6-hotel .primary{margin-top:18px}
+#food .f6-contact{margin-top:11px}
+#food .f6-hotel .f6-credit{font-size:12px;color:#65736b}
+.f6-sheet:has(#f6-inquiry) h2{margin-top:3px}
+.f6-sheet .meal-info{margin-top:16px}
+.f6-sheet .meal-info+.f6-more{margin-top:0}
+@media(max-width:360px){
+ #rooms .browse{gap:12px}
+ #rooms .select-top h1{letter-spacing:0;font-size:clamp(17px,5.6vw,20px)}
+ #rooms #myDraft,#guide .g6-top>.textlink,#traffic #ff-pickup{font-size:12px}
+ #rooms .browse .finder-start{font-size:12px;padding-left:0}
+ #rooms #roomTabs .tab,#guide #placeTabs .tab{font-size:12px;letter-spacing:0}
+ #food .f6-nav button,#guide #tripTabs button{font-size:13px}
+ #traffic .ff-journey{padding-inline:12px}
+ #traffic .ff-journey #routeTitle{font-size:16px}
+ #traffic .prep61 summary{font-size:16px;gap:6px}
+}
+/* Match the existing ROOMS & SUITES heading from the booking preview. */
+#rooms .select-top h1::before{content:"ROOMS & SUITES";display:block;font:400 10.5px/1.5 Georgia,serif;letter-spacing:.19em;color:var(--bronze);margin-bottom:6px}
+#rooms .select-top>.row{align-items:end}
+#rooms #myDraft{padding-block:4px;min-height:34px}
+#rooms .stay-line{margin-top:16px}
+#rooms .room-shell:has(.empty) .empty{padding-inline:0}
+#rooms #roomTabs .tab{min-height:37px}
+#rooms .empty .secondary{background:transparent}
+#rooms #roomList .miniActs button{min-height:33px}
+#rooms #roomList .compare-toggle{padding-inline:9px}
+#rooms #roomList .miniActs{gap:9px}
+#rooms #roomList .miniActs>:last-child{margin-right:-6px}
+#guide .g6-credit{margin-bottom:10px}
+#traffic .prep61 summary small{white-space:nowrap}
+#tips #ff-check-heading{scroll-margin-top:85px}
+@media(max-width:360px){#rooms #myDraft{min-height:30px}#rooms .select-top>.row{gap:4px}}
+</style><style>/* Preserve the existing cover, calendar, typography and photo order. */
+#rooms .browse .finder-start{background:#e7ede6;color:#153f3b;min-height:36px;margin-block:4px;padding:6px 13px;border:1px solid #bacbc0;font-size:13px;gap:6px;font-weight:500;letter-spacing:.025em}
+#rooms .browse .finder-start svg{width:16px;height:16px;flex:none}
+#rooms #roomList .compare-toggle{border:1px solid #becdc3;background:transparent;color:#193e3b;min-width:62px;padding:5px 9px;line-height:1.5}
+#rooms #roomList .compare-toggle[aria-pressed=true]{border-color:#38665c;background:#e4eee8;color:#184a40}
+#rooms #roomList .miniActs{gap:13px}
+#rooms #roomList .miniActs>:last-child{margin-right:0}
+#rooms .deck61 .legend61{inset:auto 10px 10px auto;width:max-content;max-width:calc(100% - 20px);padding:5px 10px;background:rgba(9,33,34,.72);align-items:center;gap:11px}
+#rooms .deck61 .legend61 b{line-height:1.5;font-size:12px;letter-spacing:.025em}
+#rooms .deck61 .legend61 output{font:500 12px/1.4 var(--sans,sans-serif);letter-spacing:.04em}
+#rooms .deck61 .legend61 em,#rooms .deck61 .progress61{display:none}
+#rooms .deck61 .turn61:before{inset:9px 5px;background:#0c242731}
+#rooms .deck61 .turn61 svg{width:18px;height:18px}
+#rooms .deck61 .open61{transition:none}
+#traffic #ff-pickup{font-size:14px;font-weight:550;letter-spacing:.02em;text-decoration-line:underline;text-decoration-color:#a58756;text-underline-offset:5px;text-decoration-thickness:1px;min-height:42px;color:#19423e}
+#guide .readNext61{display:flex;align-items:center;justify-content:space-between;margin:7px 0 0;width:100%;min-height:54px;text-align:left;letter-spacing:.055em;color:#133e3a;font:600 17px/1.5 var(--serif);border-top:1px solid var(--line);padding:15px 1px 8px}
+#guide .readNext61 span{font:400 22px/1 Georgia,serif;color:#85633e}
+#guide #tripPlan:has(.g6-credit){margin-bottom:0}
+#guide #tripPlan .trip-inner{padding-bottom:0}
+#guide #tripPlan .g6-credit{margin-bottom:1px}
+#guide #places+.g6-row+.readNext61{margin-top:17px}
+#app .v6-save{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;gap:4px}
+.v6-save .islandHeart61{width:1.13em;height:1.13em;flex:none;display:inline-block;vertical-align:middle}
+.v6-save[aria-pressed=true] .islandHeart61{fill:currentColor}
+#app .qrFrame{display:inline-flex;align-items:center;justify-content:center;cursor:zoom-in}
+#app .qrFrame img.qr{width:100%;height:auto;aspect-ratio:1;display:block;object-fit:contain;background:#fff}
+.deskZoom51 img{object-fit:contain;user-select:auto;-webkit-touch-callout:default}
+@media(max-width:360px){
+ #rooms .browse .finder-start{padding-inline:9px;font-size:12px;gap:4px}
+ #rooms .browse .finder-start svg{width:14px}
+ #rooms .browse button:not(.finder-start){font-size:13px}
+ #rooms #roomList .miniActs{gap:8px}
+ #rooms #roomList .compare-toggle{min-width:56px;padding:5px 6px}
+ #rooms .deck61 .legend61{gap:8px;bottom:8px;right:8px;padding:4px 8px}
+ #rooms .deck61 .legend61 b,#rooms .deck61 .legend61 output{font-size:11px}
+ #traffic #ff-pickup{font-size:13px}
+}
+@media(hover:hover){
+ #rooms .browse .finder-start:hover{background:#d4e3da}
+ #rooms #roomList .compare-toggle:hover{border-color:#507e72}
+ #guide .readNext61:hover,#traffic #ff-pickup:hover{color:#846439}
+}
+</style><style>
+#toast{pointer-events:none;z-index:10000}
+#app>header .saveTop{width:38px;height:42px}
+#app>header .saveTop i{top:7px;right:4px}
+#home .hero-bottom .home-scroll{position:absolute;left:49%;top:50%;transform:translate(-50%,-50%);width:40px;justify-content:center;color:#fff;opacity:.88;z-index:1}
+#home .hero-bottom .home-scroll svg{width:22px;height:22px}
+#home .quickLinks button:hover{color:#876638}
+#home .quickLinks button:focus-visible{outline-offset:-3px}
+#home .below-cover .double button{width:100%}
+#rooms .browse .finder-start:active{background:#d4e3da}
+@media(max-width:370px){
+ #home .hero-bottom .home-scroll{left:47%;width:33px}
+ #home .hero-bottom .scene-pause{width:26px;height:26px;margin-right:4px}
+ #home .scene-controls button{width:22px}
+}
+@media(min-width:700px){
+ #home .quickLinks{margin:auto;padding-inline:8%}
+ #home .below-cover{max-width:1110px;margin-inline:auto}
+ #home .below-cover .double{gap:24px}
+ #home .below-cover .double button{aspect-ratio:1.55}
+ #home .hero h1{font-size:clamp(48px,5.6vw,86px)}
+ #home .hero-copy{bottom:clamp(93px,15dvh,180px)}
+ #home .hero-bottom .discover{font-size:15px}
+ #home .hero-bottom .home-scroll{width:48px}
+ #home .hero .hero-kicker{font-size:14px}
+ #home .hero p{font-size:18px}
+ #home .hero-en{font-size:11px}
+}
+@media(min-width:700px) and (max-height:610px){
+ #home .luxehero{min-height:495px}
+ #home .hero h1{font-size:40px}
+}
+
 </style></head><body data-page="home" class="atCover"><div id="app"><header><a class="brand" href="#home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 288 288" width="46" height="46" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M144 0a144 144 0 1 0 0 288a144 144 0 1 0 0-288Z M130 19L160 35Q175 43 166 59C151 88 132 116 116 137Q109 147 119 154L141 169L136 177L77 138Q61 129 72 113C91 86 113 53 130 19Z M158 269L128 253Q113 245 122 229C137 200 156 172 172 151Q179 141 169 134L147 119L152 111L211 150Q227 159 216 175C197 202 175 235 158 269Z"/></svg><span>夕会悬崖<small>XIHUI CLIFF HOTEL</small></span></a><div class="desktop-menu" role="navigation" aria-label="主导航"><button onclick="go('home')" data-section="home">夕会</button><button onclick="go('rooms')" data-section="rooms">选房</button><button onclick="go('traffic')" data-section="traffic">上岛</button><button onclick="go('guide')" data-section="guide">攻略</button><button onclick="go('food')" data-section="food">美食</button></div><div class="topTools"><button class="saveTop" onclick="showSavedIsland()" aria-label="我的收藏"><svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" fill="none"><path d="M6 3h12v18l-6-4-6 4Z"/></svg><i id="saveDot" hidden></i></button><button class="textlink" onclick="go('service')">联系前台 ↗</button></div></header>
 <section class="view active" id="home">
 <div class="hero luxehero" aria-label="夕会悬崖酒店">
@@ -1119,13 +1570,10 @@ body.atCover #app>header {text-shadow:none}
   <div class="hero-kicker">浙江舟山　·　嵊泗泗礁本岛</div>
   <h1>向前一步<br>是大海</h1>
   <p>夕会悬崖度假酒店</p><span class="hero-en" lang="en">ONE STEP CLOSER TO THE SEA</span>
-  <div class="hero-actions">
-   <button class="hero-cta solid" onclick="allLodgings()">官方直订咨询</button>
-   <button class="hero-cta journey" onclick="V6Guide.backPlan()">安排岛上行程 <svg viewBox="0 0 34 12" aria-hidden="true"><path d="M0 6H32L26 1M32 6L26 11" fill="none" stroke="currentColor"/></svg></button>
-  </div>
  </div>
  <div class="hero-bottom">
   <button class="discover" onclick="go('about')">认识夕会悬崖 <span>›</span></button>
+  <button class="home-scroll" type="button" aria-label="下滑查看住在夕会、食在夕会、玩在夕会" onclick="scrollToIsland61()"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></button>
   <button class="scene-pause" id="pauseSea" aria-label="暂停海景轮播" aria-pressed="false">Ⅱ</button><div class="scene-controls" aria-label="酒店实景">
    <button aria-label="临崖夜色" onclick="setScene(0)" aria-pressed="true"></button>
    <button aria-label="海湾庭院" onclick="setScene(1)" aria-pressed="false"></button>
@@ -1133,35 +1581,18 @@ body.atCover #app>header {text-shadow:none}
   </div>
  </div>
 </div>
-<div class="overlap">
- <button onclick="editStay()" id="tripEdit" aria-label="修改入住、离店日期和人数">
-  <span><small>入住</small><b id="arriveDay"></b></span>
-  <i id="stayLength"></i>
-  <span><small>离店</small><b id="leaveDay"></b></span>
-  <span class="guestInfo"><small>入住人数</small><b id="guestCount"></b></span>
- </button>
- <button class="primary" onclick="chooseFromHome()">偏好选房 <span>↗</span></button>
-</div>
-<div hidden><div class="row"><b>计划入住</b><span class="minitext" id="homeNights">1晚</span></div><div class="dategrid"><div class="field"><label for="checkin">入住日期</label><input id="checkin" type="date"/></div><div class="field"><label for="checkout">退房日期</label><input id="checkout" type="date"/></div></div><div class="dategrid"><div class="field"><label for="adults">成人</label><select id="adults"><option>1</option><option selected="">2</option><option>3</option><option>4</option><option>5及以上</option></select></div><div class="field"><label for="children">儿童</label><select id="children"><option>0</option><option>1</option><option>2</option><option>3及以上</option></select></div></div></div><div class="quickLinks">
- <button onclick="go('traffic')"><span>01</span>上岛船票</button>
- <button onclick="go('stay')"><span>02</span>在店度假</button>
- <button onclick="V6Ferry.arrival()"><span>03</span>码头接送</button>
- <button onclick="go('tips')"><span>04</span>行前提醒</button>
-</div>
-<section class="home-letter">
+<div class="quickLinks" role="navigation" aria-label="夕会快捷入口"><button type="button" data-act="go/rooms"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 19 18.2 4.6a2.7 2.7 0 0 1 3.6 0L37.5 19M6.5 15V6h5v4.4M6.5 20.5 20 8l13.5 12.5V35h-27z"/><path stroke="none" fill="currentColor" d="M16.6 18.2h2.6v2.6h-2.6zm4.2 0h2.6v2.6h-2.6zm-4.2 4.2h2.6V25h-2.6zm4.2 0h2.6V25h-2.6z"/></svg><span>住在夕会</span></button><button type="button" data-act="go/food"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 18.5h33c-1.4 9.3-8.2 15-16.5 15S5 27.8 3.5 18.5ZM5 7.5h3m14 0h15M5 12h2m14 0h15M9 18.5v-6q0-6.2 4-7.2m1 13.2v-6q0-6.2 4-7.2m1 13.2v-6q0-6.2 4-7.2"/></svg><span>食在夕会</span></button><button type="button" data-act="go/spots"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="2"><path d="M2 18Q4.1 6.8 13.5 5.4 23 4.1 28 14.1q-4.1-1.5-6.7 1-3.5-1.6-6.4 1-3.3-1.7-6.4 1Q5.4 15.5 2 18ZM13.5 5.4 13.2 3.6M15 16l2.6 16M23 18.8q9.4-6.3 14.9 6.6-3-2.6-5.3-2.4-1.7-2.2-4.8-2.2-1.7-1.9-4.8-2Zm9.7-1.1.6-1.3m-3 5.3-4.9 10.8M8.5 35.5q11.5-6.2 24 0Z"/></g></svg><span>玩在夕会</span></button></div><section class="home-letter">
  <button class="coverLink" onclick="go('about')"><img data-pic="p010" alt="夕会楼梯转角的海" loading="lazy"><span>海湾的这一侧</span></button>
  <div class="letter-note"><p>在夕会，我们有一处格外喜欢的海景。</p><p>它藏在楼梯的转角。两面白墙之间，留着一小片天空，和一截远远的海平线。</p><button class="textlink" onclick="go('about')">读夕会的信　↗</button></div>
 </section>
-<section class="section opening">
- <div class="head"><div><div class="tiny">ROOMS &amp; SUITES</div><h2>住在海边</h2></div><button class="textlink" onclick="allLodgings()">全部客房　›</button></div>
- <div id="highlightRooms"></div>
-</section>
+<div class="below-cover"><section><div class="chapter"><div><small class="over">ISLAND LIFE</small><h2>海岛时光</h2></div></div><div class="double"><button type="button" class="promo" data-act="go/guide"><img data-pic="p033" alt="" loading="lazy"><span>海岛攻略<svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></span></button><button type="button" class="promo" data-act="go/where"><img data-pic="p001" alt="" loading="lazy"><span>岛上美食<svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19 19 5M6 5h13v13"/></svg></span></button></div></section></div>
 <div class="foot">嵊泗县五龙乡会城村西会城路100号<br><button class="textlink" onclick="go('service')">联系前台</button>　·　<button class="textlink" onclick="credits()">照片来源</button></div>
 
 </section><section class="view" id="rooms">
+<div hidden id="visitState61"><div class="dategrid"><div class="field"><label for="checkin">入住日期</label><input id="checkin" type="date"/></div><div class="field"><label for="checkout">退房日期</label><input id="checkout" type="date"/></div></div><div class="dategrid"><div class="field"><label for="adults">成人</label><select id="adults"><option>1</option><option selected="">2</option><option>3</option><option>4</option><option>5及以上</option></select></div><div class="field"><label for="children">儿童</label><select id="children"><option>0</option><option>1</option><option>2</option><option>3及以上</option></select></div></div></div>
   <div class="select-top">
     <div class="row"><h1>哪一扇窗，属于你？</h1><button class="textlink" onclick="showBookingSaved()" id="myDraft">询问前台 ↗</button></div>
-    <button class="stay-line" onclick="editStay()"><span><b id="staySummary"></b><small id="guestSummary"></small></span><span>修改　›</span></button>
+    <button class="stay-line" id="roomVisit61" onclick="editStay()" aria-haspopup="dialog"><span><b id="staySummary"></b><small id="guestSummary"></small></span><span>修改　›</span></button>
     <div class="browse">
       <button id="byType" onclick="setBrowse('type')">按房型选</button>
       <button id="byRoom" onclick="setBrowse('no')">按房号查</button>
@@ -1174,11 +1605,11 @@ body.atCover #app>header {text-shadow:none}
     <div id="chosenFilters"></div>
     <div class="row count-line"><span id="roomCount" aria-live="polite"></span><label><input type="checkbox" id="onlyPics" onchange="onlyPics=this.checked;renderRooms()"> 只看有图</label></div>
     <div id="roomList"></div>
-    <button class="secondary" onclick="go('service')">没选好？联系前台　↗</button>
+
     <button class="textlink return-top" onclick="window.scrollTo(0,0)">回到筛选条件 ↑</button>
   </div>
 </section>
-<section id="traffic" class="view"></section><section id="guide" class="view"></section><section id="food" class="view"></section><section id="service" class="view"></section><section id="about" class="view"></section><section id="stay" class="view"></section><section id="tips" class="view"></section><aside class="compare-bar" hidden="" id="compareBar"><div><strong id="compareCount">已选 0 / 3</strong><small>可选 2–3 项并排看</small></div><button class="textlink" onclick="clearCompare()">清空</button><button class="primary" onclick="openCompare()">查看对比 ↗</button></aside><nav aria-label="主导航" class="bottom"><button class="nav on" data-page="home" onclick="go('home')"><svg viewbox="0 0 24 24"><path d="M3 11l9-8 9 8v10H3zM9 21v-7h6v7"></path></svg>夕会</button><button class="nav" data-page="rooms" onclick="go('rooms')"><svg viewbox="0 0 24 24"><path d="M3 18V5m18 13V9M3 15h18M3 9h6v6m0-6h8a4 4 0 014 4v2M3 18v3m18-3v3"></path></svg>选房</button><button class="nav" data-page="traffic" onclick="go('traffic')"><svg viewbox="0 0 24 24"><path d="M3 14l9-4 9 4-3 6H6zM7 12V5h10v7M12 5V2M2 22c3-2 4-2 6 0 2-2 6-2 8 0 2-2 4-2 6 0"></path></svg>上岛</button><button class="nav" data-page="guide" onclick="go('guide')"><svg viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M16 8l-2 6-6 2 2-6z"></path></svg>攻略</button><button class="nav" data-page="food" onclick="go('food')"><svg viewbox="0 0 24 24"><path d="M4 3v7a3 3 0 006 0V3M7 3v18M19 3c-4 3-4 8-4 10h4m0-10v18"></path></svg>美食</button></nav><div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div aria-label="夕会详情与咨询" aria-modal="true" class="sheet" role="dialog"><div class="row"><span class="tiny">ROOM DETAILS</span><button aria-label="关闭" class="close" onclick="closeModal()">×</button></div><div id="modalBody"></div></div></div><div class="toast" id="toast" role="status"></div></div>
+<section id="traffic" class="view"></section><section id="guide" class="view"></section><section id="food" class="view"></section><section id="service" class="view"></section><section id="about" class="view"></section><section id="stay" class="view"></section><section id="tips" class="view"></section><aside class="compare-bar" hidden="" id="compareBar"><div><strong id="compareCount">已选 0 / 3</strong><small>可选 2–3 项并排看</small></div><button class="textlink" onclick="clearCompare()">清空</button><button class="primary" onclick="openCompare()">查看对比 ↗</button></aside><nav aria-label="主导航" class="bottom"><button class="nav on" data-page="home" onclick="go('home')"><svg viewbox="0 0 24 24"><path d="M3 11l9-8 9 8v10H3zM9 21v-7h6v7"></path></svg>夕会</button><button class="nav" data-page="rooms" onclick="go('rooms')"><svg viewbox="0 0 24 24"><path d="M3 18V5m18 13V9M3 15h18M3 9h6v6m0-6h8a4 4 0 014 4v2M3 18v3m18-3v3"></path></svg>选房</button><button class="nav" data-page="traffic" onclick="go('traffic')"><svg viewbox="0 0 24 24"><path d="M3 14l9-4 9 4-3 6H6zM7 12V5h10v7M12 5V2M2 22c3-2 4-2 6 0 2-2 6-2 8 0 2-2 4-2 6 0"></path></svg>上岛</button><button class="nav" data-page="guide" onclick="document.body.dataset.page==='home'?V6Guide.backPlan():go('guide')"><svg viewbox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M16 8l-2 6-6 2 2-6z"></path></svg>攻略</button><button class="nav" data-page="food" onclick="document.body.dataset.page==='home'?V6Food.jump('hotel'):go('food')"><svg viewbox="0 0 24 24"><path d="M4 3v7a3 3 0 006 0V3M7 3v18M19 3c-4 3-4 8-4 10h4m0-10v18"></path></svg>美食</button></nav><div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div aria-label="夕会详情与咨询" aria-modal="true" class="sheet" role="dialog"><div class="row"><span class="tiny">ROOM DETAILS</span><button aria-label="关闭" class="close" onclick="closeModal()">×</button></div><div id="modalBody"></div></div></div><div class="toast" id="toast" role="status"></div></div>
 
 <script>
 const media={"r013":"assets/r013.webp","r005":"assets/r005.webp","r007":"assets/r007.webp","r010":"assets/r010.webp","r011":"assets/r011.webp","r015":"assets/r015.webp","r019":"assets/r019.webp","r023":"assets/r023.webp","r021":"assets/r021.webp","r025":"assets/r025.webp","r027":"assets/r027.webp","r033":"assets/r033.webp","r035":"assets/r035.webp","r037":"assets/r037.webp","r029":"assets/r029.webp","r038":"assets/r038.webp","r047":"assets/r047.webp","r043":"assets/r043.webp","r046":"assets/r046.webp","r050":"assets/r050.webp","r052":"assets/r052.webp","r054":"assets/r054.webp","r058":"assets/r058.webp","r056":"assets/r056.webp","r059":"assets/r059.webp","r060":"assets/r060.webp","r061":"assets/r061.webp","r062":"assets/r062.webp","r064":"assets/r064.webp","r063":"assets/r063.webp","r065":"assets/r065.webp","r068":"assets/r068.webp","r066":"assets/r066.webp","r069":"assets/r069.webp","r090":"assets/r090.webp","r095":"assets/r095.webp","r087":"assets/r087.webp","r074":"assets/r074.webp","r094":"assets/r094.webp","r076":"assets/r076.webp","r086":"assets/r086.webp","r084":"assets/r084.webp","r083":"assets/r083.webp","r100":"assets/r100.webp","r097":"assets/r097.webp","r098":"assets/r098.webp","r102":"assets/r102.webp","r105":"assets/r105.webp","r104":"assets/r104.webp","r106":"assets/r106.webp","r108":"assets/r108.webp","r121":"assets/r121.webp","r112":"assets/r112.webp","r119":"assets/r119.webp","r118":"assets/r118.webp","r110":"assets/r110.webp","r114":"assets/r114.webp","r122":"assets/r122.webp","r123":"assets/r123.webp","r129":"assets/r129.webp","r127":"assets/r127.webp","r131":"assets/r131.webp","r126":"assets/r126.webp","r132":"assets/r132.webp","r134":"assets/r134.webp","r138":"assets/r138.webp","r146":"assets/r146.webp","r145":"assets/r145.webp","r143":"assets/r143.webp","r141":"assets/r141.webp","r148":"assets/r148.webp","r149":"assets/r149.webp","r147":"assets/r147.webp","r150":"assets/r150.webp","r152":"assets/r152.webp","r151":"assets/r151.webp","r164":"assets/r164.webp","r165":"assets/r165.webp","r167":"assets/r167.webp","r166":"assets/r166.webp","r172":"assets/r172.webp","r175":"assets/r175.webp","r174":"assets/r174.webp","r173":"assets/r173.webp","r176":"assets/r176.webp","r177":"assets/r177.webp","r178":"assets/r178.webp","r180":"assets/r180.webp","r182":"assets/r182.webp","r179":"assets/r179.webp","p001":"assets/p001.webp","p014":"assets/p014.webp","p016":"assets/p016.webp","p023":"assets/p023.webp","p027":"assets/p027.webp","p028":"assets/p028.webp","p036":"assets/p036.webp","p038":"assets/p038.webp","p040":"assets/p040.webp","p147":"assets/p147.webp","leftcoast":"assets/leftcoast.webp","lighthouse":"assets/lighthouse.webp","jihu":"assets/jihu.webp","tiana":"assets/tiana.webp","bianjiao":"assets/bianjiao.webp","exhibit":"assets/exhibit.webp","p074":"assets/p074.webp","dish5":"assets/dish5.webp","dish6":"assets/dish6.webp","dish7":"assets/dish7.webp","dish8":"assets/dish8.webp","dish9":"assets/dish9.webp","dish10":"assets/dish10.webp","dish11":"assets/dish11.webp","dish12":"assets/dish12.webp","dish16":"assets/dish16.webp","dish18":"assets/dish18.webp","dish21":"assets/dish21.webp","dish22":"assets/dish22.webp","dish24":"assets/dish24.webp","viewG7":"assets/viewG7.webp","viewM7":"assets/viewM7.webp","viewE2":"assets/viewE2.webp","viewJ7":"assets/viewJ7.webp","viewH2":"assets/viewH2.webp","viewL7":"assets/viewL7.webp","viewE4":"assets/viewE4.webp","viewN7":"assets/viewN7.webp","viewI7":"assets/viewI7.webp","viewI10":"assets/viewI10.webp","viewD12":"assets/viewD12.webp","viewO7":"assets/viewO7.webp","viewO9":"assets/viewO9.webp","viewO11":"assets/viewO11.webp","p002":"assets/p002.webp","jinsha":"assets/jinsha.webp","caiyuanMarket":"assets/caiyuanMarket.webp","p003":"assets/p003.webp","p010":"assets/p010.webp","p022":"assets/p022.webp","p032":"assets/p032.webp","p033":"assets/p033.webp","p043":"assets/p043.webp","wechat":"assets/wechat.png","q001":"assets/rooms827/q001.webp","q002":"assets/rooms827/q002.webp","q003":"assets/rooms827/q003.webp","q004":"assets/rooms827/q004.webp","q005":"assets/rooms827/q005.webp","q006":"assets/rooms827/q006.webp","q007":"assets/rooms827/q007.webp","q008":"assets/rooms827/q008.webp","q009":"assets/rooms827/q009.webp","q010":"assets/rooms827/q010.webp","q011":"assets/rooms827/q011.webp","q012":"assets/rooms827/q012.webp","q013":"assets/rooms827/q013.webp","q014":"assets/rooms827/q014.webp","q015":"assets/rooms827/q015.webp","q016":"assets/rooms827/q016.webp","q017":"assets/rooms827/q017.webp","q018":"assets/rooms827/q018.webp","q019":"assets/rooms827/q019.webp","q020":"assets/rooms827/q020.webp","q021":"assets/rooms827/q021.webp","q022":"assets/rooms827/q022.webp","q023":"assets/rooms827/q023.webp","q024":"assets/rooms827/q024.webp","q025":"assets/rooms827/q025.webp","q026":"assets/rooms827/q026.webp","q027":"assets/rooms827/q027.webp","q028":"assets/rooms827/q028.webp","q029":"assets/rooms827/q029.webp","q030":"assets/rooms827/q030.webp","q031":"assets/rooms827/q031.webp","q032":"assets/rooms827/q032.webp","q033":"assets/rooms827/q033.webp","q034":"assets/rooms827/q034.webp","q035":"assets/rooms827/q035.webp","q036":"assets/rooms827/q036.webp","q037":"assets/rooms827/q037.webp","q038":"assets/rooms827/q038.webp","q039":"assets/rooms827/q039.webp","q040":"assets/rooms827/q040.webp","q041":"assets/rooms827/q041.webp","q042":"assets/rooms827/q042.webp","q043":"assets/rooms827/q043.webp","q044":"assets/rooms827/q044.webp","q045":"assets/rooms827/q045.webp","q046":"assets/rooms827/q046.webp","q047":"assets/rooms827/q047.webp","q048":"assets/rooms827/q048.webp","q049":"assets/rooms827/q049.webp","q050":"assets/rooms827/q050.webp","pick5302":"assets/rooms827/pick5302.webp","pick4301":"assets/rooms827/pick4301.webp","pick2302":"assets/rooms827/pick2302.webp","pick2303":"assets/rooms827/pick2303.webp","pick5303":"assets/rooms827/pick5303.webp"};const thumb=Object.assign({},media,{"p001":"assets/sizes/p001-800.webp","p014":"assets/sizes/p014-800.webp","p016":"assets/sizes/p016-800.webp","p023":"assets/sizes/p023-800.webp","p027":"assets/sizes/p027-800.webp","p028":"assets/sizes/p028-800.webp","p036":"assets/sizes/p036-800.webp","p038":"assets/sizes/p038-800.webp","p040":"assets/sizes/p040-800.webp","p147":"assets/sizes/p147-800.webp","leftcoast":"assets/sizes/leftcoast-800.webp","lighthouse":"assets/sizes/lighthouse-800.webp","jihu":"assets/sizes/jihu-800.webp","bianjiao":"assets/sizes/bianjiao-800.webp","p074":"assets/sizes/p074-800.webp","dish5":"assets/sizes/dish5-800.webp","dish7":"assets/sizes/dish7-800.webp","dish8":"assets/sizes/dish8-800.webp","dish9":"assets/sizes/dish9-800.webp","dish10":"assets/sizes/dish10-800.webp","dish12":"assets/sizes/dish12-800.webp","dish16":"assets/sizes/dish16-800.webp","dish18":"assets/sizes/dish18-800.webp","dish21":"assets/sizes/dish21-800.webp","dish22":"assets/sizes/dish22-800.webp","dish24":"assets/sizes/dish24-800.webp","viewE2":"assets/sizes/viewE2-800.webp","viewE4":"assets/sizes/viewE4-800.webp","p002":"assets/sizes/p002-800.webp","jinsha":"assets/sizes/jinsha-800.webp","caiyuanMarket":"assets/sizes/caiyuanMarket-800.webp","p003":"assets/sizes/p003-800.webp","p010":"assets/sizes/p010-800.webp","p022":"assets/sizes/p022-800.webp","p032":"assets/sizes/p032-800.webp","p033":"assets/sizes/p033-800.webp","p043":"assets/sizes/p043-800.webp"});
@@ -1187,7 +1618,7 @@ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 function getStore(k,def){try{return JSON.parse(localStorage.getItem(k))??def}catch{return def}}function putStore(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}}
 function toast(s){$('toast').textContent=s;$('toast').style.display='block';clearTimeout(window.tt);window.tt=setTimeout(()=>$('toast').style.display='none',2300)}
 function shortDay(s){return Number(s.slice(5,7))+"月"+Number(s.slice(8))+"日"}
-const localDate=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;const dayAfter=s=>{let d=new Date(s+'T12:00:00');d.setDate(d.getDate()+1);return localDate(d)};const today=localDate(new Date());$('checkin').min=today;$('checkin').value=today;$('checkout').value=dayAfter(today);function dates(){if(!$('checkin').value||$('checkin').value<today)$('checkin').value=today;let min=dayAfter($('checkin').value);$('checkout').min=min;if(!$('checkout').value||$('checkout').value<min)$('checkout').value=min;let nights=Math.round((Date.parse($('checkout').value)-Date.parse($('checkin').value))/86400000);$('homeNights').textContent=nights+'晚';$('staySummary').textContent=shortDay($('checkin').value)+' – '+shortDay($('checkout').value)+' · '+nights+' 晚';$('guestSummary').textContent=$('adults').value+'位成人'+(Number.parseInt($('children').value)?' · '+$('children').value+'位儿童':'');updateStrip(nights);return nights}['checkin','checkout','adults','children'].forEach(x=>$(x).addEventListener('change',dates));dates();
+const localDate=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;const dayAfter=s=>{let d=new Date(s+'T12:00:00');d.setDate(d.getDate()+1);return localDate(d)};const today=localDate(new Date());$('checkin').min=today;$('checkin').value=today;$('checkout').value=dayAfter(today);function dates(){if(!$('checkin').value||$('checkin').value<today)$('checkin').value=today;let min=dayAfter($('checkin').value);$('checkout').min=min;if(!$('checkout').value||$('checkout').value<min)$('checkout').value=min;let nights=Math.round((Date.parse($('checkout').value)-Date.parse($('checkin').value))/86400000);$('staySummary').textContent=shortDay($('checkin').value)+' – '+shortDay($('checkout').value)+' · '+nights+' 晚';$('guestSummary').textContent=$('adults').value+'位成人'+(Number.parseInt($('children').value)?' · '+$('children').value+'位儿童':'');$('roomVisit61').setAttribute('aria-label','修改日期和人数，'+$('staySummary').textContent+'，'+$('guestSummary').textContent);return nights}['checkin','checkout','adults','children'].forEach(x=>$(x).addEventListener('change',dates));dates();
 let scene=0;
 const heroSlides=[...document.querySelectorAll('.hero .scene')];
 function setScene(n){
@@ -1197,17 +1628,10 @@ function setScene(n){
 }
 function moveScene(d){setScene(scene+d)}
 setScene(0);
-function updateStrip(n){
- $('arriveDay').textContent=shortDay($('checkin').value);$('leaveDay').textContent=shortDay($('checkout').value);
- $('stayLength').textContent=n+'晚';
- const a=$('adults').value,c=$('children').value;
- $('guestCount').textContent=c==='0'?a+'位成人':a+'大 '+c+'小';
- $('tripEdit').setAttribute('aria-label','修改入住信息，'+$('staySummary').textContent+'，'+$('guestSummary').textContent)
-}
 function updateHeader(){document.body.classList.toggle('atCover',document.body.dataset.page==='home'&&window.scrollY<32)}
 window.addEventListener('scroll',updateHeader,{passive:true});
 
-const records=[{"id":"2101","no":"2101","building":"2","wing":"春屿","full":"春屿·庭院海景·双床房","bath":"无","name":"庭院海景双床房","bed":"1.2 米双床，可合为 2.4 米","tags":["双床可调","庭院"],"note":"想要庭院和可拼的双床，又不需要浴缸，可以先看这一间。床区有高差，带长辈可先看第二张照片。","pics":["r013","r005","r007","r010","r011"],"kind":"room","area":"48–60","floor":"1","v4name":"春屿·庭院海景·双床房","viewTags":["海景"]},{"id":"2102","no":"2102","building":"2","wing":"春屿","full":"春屿·庭院海景·双床房","bath":"浴缸位置待确认","name":"庭院海景双床房","bed":"1.2 米双床，可合为 2.4 米","tags":["双床可调","庭院","浴缸"],"note":"可以分成两张床，也能合在一起。沙发和床之间有台阶，夜里起身走动要留心。浴缸的位置请预订前向前台确认。","pics":["r015","r019","r023","r021"],"kind":"room","area":"48–60","floor":"1","v4name":"春屿·庭院海景·双床房","viewTags":["海景"]},{"id":"2103","no":"2103","building":"2","wing":"春屿","full":"春屿·庭院海景·大床房","bath":"室内泡池","name":"庭院海景大床房","bed":"两张 1.2 米床，可拼成 2.4 米大床","tags":["双床可调","大床房","庭院","泡池"],"note":"想住庭院、在室内泡一泡，可以优先看这里。房型叫大床房，两张单人床可以拼合，想分开睡请提前确认。","pics":["r025","r027"],"kind":"room","area":"","floor":"","v4name":"","viewTags":["海景"]},{"id":"2201","no":"2201","building":"2","wing":"春屿","full":"春屿·270°海景戏水池·大床房","bath":"无","name":"270°海景戏水池大床房","bed":"1.8 米床 + 沙发床","tags":["大床房","沙发床","戏水池","270°"],"note":"喜欢转角窗和宽阔海景，可以先看这间。想用沙发床，记得问清展开后的尺寸和是否另收费。","pics":["r033","r035","r037","r029","r038"],"kind":"room","area":"60","floor":"2","v4name":"春屿·270°海景·戏水池·大床房","viewTags":["海景","270°"]},{"id":"2202","no":"2202","building":"2","wing":"春屿","full":"春屿·海景戏水池·大床房","bath":"无","name":"海景戏水池大床房","bed":"1.8 米床 + 沙发床","tags":["大床房","沙发床","戏水池"],"note":"同样有戏水池和沙发床，这间主床宽 1.8 米。更看重主床宽度，可以同时看看 2203。","pics":["r047","r043","r046"],"kind":"room","area":"53–60","floor":"2","v4name":"春屿·海景戏水池·大床房","viewTags":["海景"]},{"id":"2203","no":"2203","building":"2","wing":"春屿","full":"春屿·海景戏水池·大床房","bath":"无","name":"海景戏水池大床房","bed":"2 米床 + 沙发床","tags":["大床房","沙发床","戏水池"],"note":"与 2202 相比，主床宽了 20 厘米。准备使用沙发床时，先确认能否铺开和可住人数。","pics":["r050","r052","r054"],"kind":"room","area":"53–60","floor":"2","v4name":"春屿·海景戏水池·大床房","viewTags":["海景"]},{"id":"2301","no":"2301","building":"2","wing":"春屿","full":"春屿·270°海景露台大床房","bath":"户外浴缸","name":"270°海景露台大床房","bed":"1.8 米床","tags":["大床房","露台","270°","浴缸"],"note":"躺在床上就能从转角窗看海。想在露台多坐一会儿，可以翻到第三张看室外空间。","pics":["r058","r056","r059","r060"],"kind":"room","area":"","floor":"","v4name":"","viewTags":["海景","270°"]},{"id":"2302","no":"2302","building":"2","wing":"春屿","full":"春屿·海景露台·大床房","bath":"户外浴缸","name":"海景露台大床房","bed":"1.8 米床","tags":["大床房","露台","浴缸"],"note":"与 2301 的主床一样宽，也有露台和户外浴缸。更在意转角视野的话，建议把两间放在一起看。","pics":["pick2302","r061","r062","r064","r063"],"kind":"room","area":"45","floor":"3","v4name":"春屿·海景露台·大床房","viewTags":["海景"]},{"id":"2303","no":"2303","building":"2","wing":"春屿","full":"春屿·套房","bath":"户外浴缸","name":"套房","bed":"1.5 米床 + 2.4 米床，可拆双床","tags":["双床可调","套房 / LOFT","浴缸","露台"],"note":"一张 1.5 米床，另一张 2.4 米床能拆分。想把孩子和大人分开安排，先问两个床区之间能否关门。","pics":["r065","r068","r066","r069","pick2303"],"kind":"room","area":"46","floor":"3","v4name":"春屿·海景露台亲子套房·2303","viewTags":["海景"]},{"id":"4101","no":"4101","building":"4","wing":"夏风","full":"夏风·悬崖庭院海景·双床房","bath":"户外浴缸","name":"悬崖庭院海景双床房","bed":"1.2 米双床，可合为 2.4 米","tags":["双床可调","庭院","浴缸"],"note":"想看庭院、需要分床，也在意户外浴缸，可以与同楼的 4102 一起问。请前台补发本间从入口到床边的照片。","pics":["q032","q033","q034","q035","q036"],"kind":"room","area":"48–58","floor":"1","v4name":"夏风·悬崖庭院海景·双床房","viewTags":["海景","悬崖"],"photoGroup":"4101、4102、5101"},{"id":"4102","no":"4102","building":"4","wing":"夏风","full":"夏风·悬崖庭院海景·双床房","bath":"户外浴缸","name":"悬崖庭院海景双床房","bed":"1.2 米双床，可合为 2.4 米","tags":["双床可调","庭院","浴缸"],"note":"窗边有沙发，庭院有浴缸。床区高出一截，带年幼的孩子或行动不便的长辈，先看看室内台阶。","pics":["r090","r095","r087","r074","r094","r076","r086","r084","r083"],"kind":"room","area":"48–58","floor":"1","v4name":"夏风·悬崖庭院海景·双床房","viewTags":["海景","悬崖"]},{"id":"4103","no":"4103","building":"4","wing":"夏风","full":"夏风·悬崖庭院海景·大床房","bath":"户外浴缸","name":"悬崖庭院海景大床房","bed":"2 米床","tags":["大床房","庭院","浴缸"],"note":"想住夏风的庭院房，偏爱一张 2 米床，可以选这一类。先看第二张照片里的庭院和浴缸。","pics":["r100","r097","r098"],"kind":"room","area":"","floor":"","v4name":"","viewTags":["海景","悬崖"]},{"id":"4201","no":"4201","building":"4","wing":"夏风","full":"夏风·悬崖海景戏水池·大床房","bath":"无","name":"悬崖海景戏水池大床房","bed":"1.8 米床 + 沙发床","tags":["大床房","沙发床","戏水池"],"note":"如果孩子喜欢照片中的小帐篷，请提前确认当日能否布置。沙发床的使用条件也要单独问。","pics":["r102","r105","r104","r106"],"kind":"room","area":"54–60","floor":"2","v4name":"夏风·悬崖海景戏水池·大床房","viewTags":["海景","悬崖"]},{"id":"4202","no":"4202","building":"4","wing":"夏风","full":"夏风·悬崖海景戏水池·大床房","bath":"无","name":"悬崖海景戏水池大床房","bed":"1.8 米床 + 沙发床","tags":["大床房","沙发床","戏水池"],"note":"有 1.8 米床和沙发床。喜欢在房里看海，可以对照白天与夜间照片，再看看沙发旁的通道。","pics":["r108","r121","r112","r119","r118","r110","r114"],"kind":"room","area":"54–60","floor":"2","v4name":"夏风·悬崖海景戏水池·大床房","viewTags":["海景","悬崖"]},{"id":"4203","no":"4203","building":"4","wing":"夏风","full":"夏风·悬崖海景戏水池·大床房","bath":"无","name":"悬崖海景戏水池大床房","bed":"2.4 米床，可拆双床","tags":["双床可调","大床房","戏水池"],"note":"想要戏水池又想分床睡，这间的 2.4 米床可以拆开。需要双床时请在预订前说明。","pics":["r122","r123"],"kind":"room","area":"54–60","floor":"2","v4name":"夏风·悬崖海景戏水池·大床房","viewTags":["海景","悬崖"]},{"id":"4204","no":"4204","building":"4","wing":"夏风","full":"宠物友好 LOFT","bath":"室内泡池","name":"宠物友好 LOFT","bed":"2 米床 + 1.5 米床","tags":["套房 / LOFT","宠物友好","泡池"],"note":"同一套 LOFT 有两张不同宽度的床。带宠物要确认体型、数量、费用和活动范围，带长辈需要先看楼梯。","pics":["q001","q002","q003","q004","q005","q006"],"kind":"room","area":"65","floor":"2","v4name":"夏风·宠物友好·loft·4204","viewTags":[]},{"id":"4301","no":"4301","building":"4","wing":"夏风","full":"夏风·270°海景露台大床房","bath":"户外浴缸","name":"270°海景露台大床房","bed":"1.8 米床","tags":["大床房","露台","270°","浴缸"],"note":"喜欢转角视野、露台与户外浴缸，可以先看这一间。主床比同楼 4302、4303 窄 20 厘米。","pics":["pick4301","r129","r127","r131","r126","r132","r134","r138"],"kind":"room","area":"45","floor":"3","v4name":"夏风·270°·海景露台·大床房","viewTags":["海景","270°"]},{"id":"4302","no":"4302","building":"4","wing":"夏风","full":"夏风·悬崖海景露台·大床房","bath":"户外浴缸","name":"悬崖海景露台大床房","bed":"2 米床","tags":["大床房","露台","浴缸"],"note":"和 4303 的主床一样宽，也有户外浴缸。很在意露台遮挡和私密性，可以请前台拍一段本间窗外的视频。","pics":["q037","q038","q039","q040"],"kind":"room","area":"45–50","floor":"3","v4name":"夏风·悬崖海景露台·大床房","viewTags":["海景","悬崖"],"photoGroup":"4302、4303"},{"id":"4303","no":"4303","building":"4","wing":"夏风","full":"夏风·悬崖海景露台·大床房","bath":"户外浴缸","name":"悬崖海景露台大床房","bed":"2 米床","tags":["大床房","露台","浴缸"],"note":"想要宽一些的床、看海的露台和户外浴缸，可先看这间。第一张能看到床和露台之间的距离。","pics":["r146","r145","r143","r141"],"kind":"room","area":"45–50","floor":"3","v4name":"夏风·悬崖海景露台·大床房","viewTags":["海景","悬崖"]},{"id":"5101","no":"5101","building":"5","wing":"秋涛","full":"秋涛·悬崖庭院海景·双床房","bath":"户外浴缸","name":"悬崖庭院海景双床房","bed":"1.2 米双床，可合为 2.4 米","tags":["双床可调","庭院","浴缸"],"note":"秋涛楼的庭院双床房，床可合并。想泡澡时，先确认户外浴缸在入住当天能否使用。","pics":["q032","q033","q034","q035","q036"],"kind":"room","area":"","floor":"","v4name":"","viewTags":["海景","悬崖"],"photoGroup":"4101、4102、5101"},{"id":"5102","no":"5102","building":"5","wing":"秋涛","full":"秋涛·悬崖庭院海景·大床房","bath":"无","name":"悬崖庭院海景大床房","bed":"2 米床","tags":["大床房","庭院"],"note":"喜欢庭院、想睡一张 2 米床，可以考虑这一间。需要泡澡可对照同楼 5101 和 5103。","pics":["q041","q042","q043","q044","q045"],"kind":"room","area":"","floor":"","v4name":"","viewTags":["海景","悬崖"],"photoGroup":"5102、5103"},{"id":"5103","no":"5103","building":"5","wing":"秋涛","full":"秋涛·超级悬崖·超大庭院·户外大泡池·海景大床房","bath":"户外泡池","name":"悬崖庭院泡池海景大床房","bed":"两张 1.2 米床，可拼成 2.4 米大床","tags":["双床可调","大床房","庭院","泡池"],"note":"想把时间留给庭院和户外泡池，可以看看这间。两张床可以拼合，分床安排和泡池使用条件请提前问。","pics":["q041","q042","q043","q044","q045"],"kind":"room","area":"","floor":"","v4name":"","viewTags":["海景","悬崖"],"photoGroup":"5102、5103"},{"id":"5201","no":"5201","building":"5","wing":"秋涛","full":"秋涛·超级悬崖·超大戏水池·海景大床房","bath":"无","name":"悬崖大戏水池海景大床房","bed":"2 米床","tags":["大床房","戏水池"],"note":"在意从床上看出去的海景，先看第一张照片。与 5203 床宽相同，窗边座位的布局可以对照实拍。","pics":["r148","r149","r147","r150","r152","r151"],"kind":"room","area":"62–67","floor":"2","v4name":"秋涛·超级悬崖·超大戏水池·海景大床房","viewTags":["海景","悬崖"]},{"id":"5202","no":"5202","building":"5","wing":"秋涛","full":"秋涛·超级悬崖·超大戏水池·海景大床房","bath":"无","name":"悬崖大戏水池海景大床房","bed":"2 米床","tags":["大床房","戏水池"],"note":"与 5201、5203 同类，主床宽 2 米。想确认具体视野、座位与水池位置，请前台发这间的当日实拍。","pics":["q016"],"kind":"room","area":"62–67","floor":"2","v4name":"秋涛·超级悬崖·超大戏水池·海景大床房","viewTags":["海景","悬崖"]},{"id":"5203","no":"5203","building":"5","wing":"秋涛","full":"秋涛·超级悬崖·超大戏水池·海景大床房","bath":"无","name":"悬崖大戏水池海景大床房","bed":"2 米床","tags":["大床房","戏水池"],"note":"想在窗边坐久一点，可以看看床旁的长椅。和 5201 同为 2 米床，建议对照两间的窗边空间。","pics":["r164","r165","r167","r166"],"kind":"room","area":"62–67","floor":"2","v4name":"秋涛·超级悬崖·超大戏水池·海景大床房","viewTags":["海景","悬崖"]},{"id":"5301","no":"5301","building":"5","wing":"秋涛","full":"秋涛·270°海景露台大床房","bath":"户外浴缸","name":"270°海景露台大床房","bed":"1.8 米床","tags":["大床房","露台","270°","浴缸"],"note":"喜欢黄昏时的窗景，可以对照第一张和第二张。想要更宽的床，可以再看 5302。","pics":["r172","r175","r174","r173"],"kind":"room","area":"54","floor":"3","v4name":"秋涛·270°·海景露台·大床房","viewTags":["海景","270°"]},{"id":"5302","no":"5302","building":"5","wing":"秋涛","full":"秋涛·超级悬崖·超大露台·海景·大床房","bath":"户外浴缸","name":"悬崖大露台海景大床房","bed":"2 米床","tags":["大床房","露台","浴缸"],"note":"想要一张 2 米床和大露台，可以先看这间。现有照片以室内为主，露台上的座位和视野可向前台索取近照。","pics":["pick5302","r176","r177","r178"],"kind":"room","area":"61","floor":"3","v4name":"秋涛·超级悬崖·超大露台·海景·大床房","viewTags":["海景","悬崖"]},{"id":"5303","no":"5303","building":"5","wing":"秋涛","full":"秋涛·套房","bath":"浴缸位置待确认","name":"套房","bed":"2.4 米床 + 1.8 米床","tags":["套房 / LOFT","浴缸","露台","日出"],"note":"两张床分别宽 2.4 米和 1.8 米。需要独立睡眠空间时，先确认两个床区有无隔门，以及浴缸具体在哪里。","pics":["r180","r182","r179","pick5303"],"kind":"room","area":"88","floor":"3","v4name":"秋涛·日出露台海景亲子套房·5303","viewTags":["海景","日出"]},{"id":"6101","no":"6101","building":"6","wing":"冬旭","full":"冬旭·日出海景庭院大床房·私汤","bath":"户外泡池","name":"日出海景庭院大床房","bed":"1.8 米床","tags":["大床房","庭院","日出","泡池","私汤"],"note":"想要庭院和户外泡池，又喜欢清晨看海，可以与 6102 一起问。日出可见度取决于季节和天气。","pics":["q017","q018","q019","q020","q021"],"kind":"room","area":"49","floor":"1","v4name":"冬旭·日出海景庭院·大床房·私汤","viewTags":["海景","日出"],"photoGroup":"6101、6102"},{"id":"6102","no":"6102","building":"6","wing":"冬旭","full":"冬旭·日出海景庭院大床房·私汤","bath":"户外泡池","name":"日出海景庭院大床房","bed":"1.8 米床","tags":["大床房","庭院","日出","泡池","私汤"],"note":"与 6101 的床宽和泡池配置相同。对庭院私密性有要求，可让前台从室内朝院子拍张近照。","pics":["q014","q015"],"kind":"room","area":"49","floor":"1","v4name":"冬旭·日出海景庭院·大床房·私汤","viewTags":["海景","日出"]},{"id":"6201","no":"6201","building":"6","wing":"冬旭","full":"冬旭·日出海景露台大床房","bath":"室内浴缸","name":"日出海景露台大床房","bed":"1.8 米床 + 沙发床","tags":["大床房","沙发床","露台","日出","浴缸"],"note":"想在室内泡澡、到露台看海，可以考虑这间。需要沙发床时先核对尺寸和费用。","pics":["q022","q023","q024","q025","q026"],"kind":"room","area":"48–52","floor":"2","v4name":"冬旭·日出海景露台·大床房","viewTags":["海景","日出"],"photoGroup":"6201、6202"},{"id":"6202","no":"6202","building":"6","wing":"冬旭","full":"冬旭·日出海景露台大床房","bath":"室内浴缸","name":"日出海景露台大床房","bed":"1.8 米床 + 沙发床","tags":["大床房","沙发床","露台","日出","浴缸"],"note":"与 6201 同类，有露台、沙发床和室内浴缸。若要挑具体视野，可以请前台拍两间窗边的对比。","pics":["q022","q023","q024","q025","q026"],"kind":"room","area":"48–52","floor":"2","v4name":"冬旭·日出海景露台·大床房","viewTags":["海景","日出"],"photoGroup":"6201、6202"},{"id":"6203","no":"6203","building":"6","wing":"冬旭","full":"冬旭·日出海景露台双床房·阳光房泡池私汤","bath":"泡池（位置请确认）","name":"日出海景露台双床房","bed":"1.2 米双床，可合为 2.4 米","tags":["双床可调","露台","日出","泡池","私汤"],"note":"可拼合的双床配露台。房名写有阳光房，想了解泡池的遮挡和保温条件，建议先看现场近照。","pics":["q027","q028","q029","q030","q031"],"kind":"room","area":"","floor":"","v4name":"","viewTags":["海景","日出"],"photoGroup":"6203、6204"},{"id":"6204","no":"6204","building":"6","wing":"冬旭","full":"冬旭·日出海景露台双床房·阳光房泡池私汤","bath":"泡池（位置请确认）","name":"日出海景露台双床房","bed":"1.2 米双床，可合为 2.4 米","tags":["双床可调","露台","日出","泡池","私汤"],"note":"想分开睡、又想在露台看海，可与 6203 一起问。预订前确认泡池的位置、使用时间与放水方式。","pics":["q027","q028","q029","q030","q031"],"kind":"room","area":"","floor":"","v4name":"","viewTags":["海景","日出"],"photoGroup":"6203、6204"},{"id":"6401","no":"6401–02","building":"6","wing":"冬旭","full":"冬旭·日出海景双卧套房+豪华客厅","bath":"室内浴缸（6402）","name":"日出海景双卧套房带客厅","bed":"1.8 米床 + 2 米床","tags":["套房 / LOFT","日出","浴缸"],"note":"希望分卧室休息，又想在客厅一起聊天，可以先看这套。两间卧室的床宽不同，请提前确认卫浴分布。","pics":["q007","q008","q009","q010","q011","q012","q013"],"kind":"room","area":"115","floor":"4","v4name":"冬旭·日出海景双卧套房+豪华客厅","viewTags":["海景","日出"]},{"id":"v2","no":"包栋","building":"4","wing":"夏风","full":"夏风九房别墅包栋","name":"九房别墅包栋","bed":"9间卧室：3张大床、6张特大床","bath":"需确认","tags":["包栋"],"note":"九间卧室分布在哪几层？如果有长辈同行，可先问哪几间出入台阶少。","pics":[],"bedrooms":9,"kind":"villa","area":"620","floor":"1–3","v4name":"夏风九房别墅包栋","viewTags":[]},{"id":"v12","no":"包栋","building":"5","wing":"秋涛","full":"秋涛九房别墅包栋","name":"九房别墅包栋","bed":"9间卧室：2张大床、8张特大床（平台标注，需确认）","bath":"需确认","tags":["包栋"],"note":"九间卧室共列出十张床。分房前可请前台发一份每间的床型和床宽。","pics":[],"bedrooms":9,"kind":"villa","area":"680","floor":"1–3","v4name":"秋涛九房别墅包栋","viewTags":[]},{"id":"v22","no":"包栋","building":"6","wing":"冬旭","full":"冬旭八房包栋","name":"八房包栋","bed":"5张大床、2张特大床（平台标注，需确认）","bath":"浴缸（使用条件请确认）","tags":["包栋","浴缸"],"note":"八房方案中只列出七张床。请先向前台核对每间的床位和包栋范围。","pics":["q046","q047","q048","q049","q050"],"bedrooms":8,"kind":"villa","area":"741","floor":"1–3","v4name":"冬旭八房包栋","viewTags":[],"photoGroup":"六栋包栋"},{"id":"o0","no":"待确认","building":"5","wing":"秋涛","full":"秋涛·超级悬崖·超大庭院·户外大泡池·海景双床房","name":"悬崖庭院泡池海景双床房","bed":"2张单人床","bath":"户外泡池（使用条件请确认）","tags":["双床房","庭院","泡池"],"note":"请确认可安排的房号、分床方式，以及户外泡池的开放时间和收费。","pics":[],"kind":"offer","area":"70","floor":"1","v4name":"秋涛·超级悬崖·超大庭院·户外大泡池·海景双床房","viewTags":["海景","悬崖"]},{"id":"o8","no":"待确认","building":"2","wing":"春屿","full":"春屿·日出270°·海景露台·大床房","name":"日出 270° 海景露台大床房","bed":"1张大床","bath":"浴缸（使用条件请确认）","tags":["大床房","浴缸","露台","日出","270°"],"note":"请确认房号和露台朝向。日出可见度取决于季节和天气。","pics":[],"kind":"offer","area":"45","floor":"3","v4name":"春屿·日出270°·海景露台·大床房","viewTags":["海景","日出","270°"]},{"id":"o11","no":"待确认","building":"5","wing":"秋涛","full":"秋涛·日出海景庭院·大床房","name":"日出海景庭院大床房","bed":"1张特大床","bath":"需确认","tags":["大床房","庭院","日出"],"note":"请确认对应房号，想看日出可请前台发一张庭院朝向的近照。","pics":[],"kind":"offer","area":"72","floor":"1","v4name":"秋涛·日出海景庭院·大床房","viewTags":["海景","日出"]},{"id":"o14","no":"待确认","building":"5","wing":"秋涛","full":"秋涛·日出海景·超大阳台·特大床房","name":"日出海景大阳台特大床房","bed":"2张单人床、1张特大床（平台标注，需确认）","bath":"需确认","tags":["大床房","阳台","日出"],"note":"请确认两张单人床与特大床能否同时使用，以及可住人数。","pics":[],"kind":"offer","area":"60","floor":"3","v4name":"秋涛·日出海景·超大阳台·特大床房","viewTags":["海景","日出"]},{"id":"o16","no":"待确认","building":"2","wing":"春屿","full":"春屿·日出海景阳台·大床房","name":"日出海景阳台大床房","bed":"1张大床","bath":"需确认","tags":["大床房","阳台","日出"],"note":"请确认对应房号、阳台大小和视野，日出可见度取决于季节和天气。","pics":[],"kind":"offer","area":"45","floor":"3","v4name":"春屿·日出海景阳台·大床房","viewTags":["海景","日出"]},{"id":"o20","no":"待确认","building":"","wing":"楼栋待确认","full":"悬崖海景庭院·大床房","name":"悬崖海景庭院大床房","bed":"1张特大床","bath":"需确认","tags":["大床房","庭院"],"note":"楼栋与房号未注明。请先确认所在楼栋、房间面积和庭院视野。","pics":[],"kind":"offer","area":"45–53","floor":"1","v4name":"悬崖海景庭院·大床房","viewTags":["海景","悬崖"]},{"id":"o24","no":"待确认","building":"6","wing":"冬旭","full":"冬旭·日出海景露台·双床房","name":"日出海景露台双床房","bed":"2张单人床、1张沙发床","bath":"需确认","tags":["双床房","沙发床","露台","日出"],"note":"请确认房号、沙发床尺寸、使用费用及可住人数。","pics":[],"kind":"offer","area":"52","floor":"2","v4name":"冬旭·日出海景露台·双床房","viewTags":["海景","日出"]}];
+const records=[{"id":"2101","no":"2101","building":"2","wing":"春屿","full":"春屿·庭院海景·双床房","bath":"无","name":"庭院海景双床房","bed":"1.2 米双床，可合为 2.4 米","tags":["双床可调","庭院"],"note":"想要庭院和可拼的双床，又不需要浴缸，可以先看这一间。床区有高差，带长辈可先看第二张照片。","pics":["r013","r005","r007","r010","r011"],"kind":"room","area":"48–60","floor":"1","v4name":"春屿·庭院海景·双床房","viewTags":["海景"]},{"id":"2102","no":"2102","building":"2","wing":"春屿","full":"春屿·庭院海景·双床房","bath":"浴缸位置待确认","name":"庭院海景双床房","bed":"1.2 米双床，可合为 2.4 米","tags":["双床可调","庭院","浴缸"],"note":"可以分成两张床，也能合在一起。沙发和床之间有台阶，夜里起身走动要留心。浴缸的位置请预订前向前台确认。","pics":["r015","r019","r023","r021"],"kind":"room","area":"48–60","floor":"1","v4name":"春屿·庭院海景·双床房","viewTags":["海景"]},{"id":"2103","no":"2103","building":"2","wing":"春屿","full":"春屿·庭院海景·大床房","bath":"室内泡池","name":"庭院海景大床房","bed":"两张 1.2 米床，可拼成 2.4 米大床","tags":["双床可调","大床房","庭院","泡池"],"note":"想住庭院、在室内泡一泡，可以优先看这里。房型叫大床房，两张单人床可以拼合，想分开睡请提前确认。","pics":["r025","r027"],"kind":"room","area":"","floor":"","v4name":"","viewTags":["海景"]},{"id":"2201","no":"2201","building":"2","wing":"春屿","full":"春屿·270°海景戏水池·大床房","bath":"无","name":"270°海景戏水池大床房","bed":"1.8 米床 + 沙发床","tags":["大床房","沙发床","戏水池","270°"],"note":"喜欢转角窗和宽阔海景，可以先看这间。想用沙发床，记得问清展开后的尺寸和是否另收费。","pics":["r033","r035","r037","r029","r038"],"kind":"room","area":"60","floor":"2","v4name":"春屿·270°海景·戏水池·大床房","viewTags":["海景","270°"]},{"id":"2202","no":"2202","building":"2","wing":"春屿","full":"春屿·海景戏水池·大床房","bath":"无","name":"海景戏水池大床房","bed":"1.8 米床 + 沙发床","tags":["大床房","沙发床","戏水池"],"note":"同样有戏水池和沙发床，这间主床宽 1.8 米。更看重主床宽度，可以同时看看 2203。","pics":["r047","r043","r046"],"kind":"room","area":"53–60","floor":"2","v4name":"春屿·海景戏水池·大床房","viewTags":["海景"]},{"id":"2203","no":"2203","building":"2","wing":"春屿","full":"春屿·海景戏水池·大床房","bath":"无","name":"海景戏水池大床房","bed":"2 米床 + 沙发床","tags":["大床房","沙发床","戏水池"],"note":"与 2202 相比，主床宽了 20 厘米。准备使用沙发床时，先确认能否铺开和可住人数。","pics":["r050","r052","r054"],"kind":"room","area":"53–60","floor":"2","v4name":"春屿·海景戏水池·大床房","viewTags":["海景"]},{"id":"2301","no":"2301","building":"2","wing":"春屿","full":"春屿·270°海景露台大床房","bath":"户外浴缸","name":"270°海景露台大床房","bed":"1.8 米床","tags":["大床房","露台","270°","浴缸"],"note":"躺在床上就能从转角窗看海。想在露台多坐一会儿，可以翻到第三张看室外空间。","pics":["r058","r056","r059","r060"],"kind":"room","area":"","floor":"","v4name":"","viewTags":["海景","270°"]},{"id":"2302","no":"2302","building":"2","wing":"春屿","full":"春屿·海景露台·大床房","bath":"户外浴缸","name":"海景露台大床房","bed":"1.8 米床","tags":["大床房","露台","浴缸"],"note":"与 2301 的主床一样宽，也有露台和户外浴缸。更在意转角视野的话，建议把两间放在一起看。","pics":["pick2302","r061","r062","r064","r063"],"kind":"room","area":"45","floor":"3","v4name":"春屿·海景露台·大床房","viewTags":["海景"]},{"id":"2303","no":"2303","building":"2","wing":"春屿","full":"春屿·套房","bath":"户外浴缸","name":"套房","bed":"1.5 米床 + 2.4 米床，可拆双床","tags":["双床可调","套房 / LOFT","浴缸","露台"],"note":"一张 1.5 米床，另一张 2.4 米床能拆分。想把孩子和大人分开安排，先问两个床区之间能否关门。","pics":["r065","r068","r066","r069","pick2303"],"kind":"room","area":"46","floor":"3","v4name":"春屿·海景露台亲子套房·2303","viewTags":["海景"]},{"id":"4101","no":"4101","building":"4","wing":"夏风","full":"夏风·悬崖庭院海景·双床房","bath":"户外浴缸","name":"悬崖庭院海景双床房","bed":"1.2 米双床，可合为 2.4 米","tags":["双床可调","庭院","浴缸"],"note":"想看庭院、需要分床，也在意户外浴缸，可以与同楼的 4102 一起问。请前台补发本间从入口到床边的照片。","pics":["q032","q033","q034","q035","q036"],"kind":"room","area":"48–58","floor":"1","v4name":"夏风·悬崖庭院海景·双床房","viewTags":["海景","悬崖"],"photoGroup":"4101、4102、5101"},{"id":"4102","no":"4102","building":"4","wing":"夏风","full":"夏风·悬崖庭院海景·双床房","bath":"户外浴缸","name":"悬崖庭院海景双床房","bed":"1.2 米双床，可合为 2.4 米","tags":["双床可调","庭院","浴缸"],"note":"窗边有沙发，庭院有浴缸。床区高出一截，带年幼的孩子或行动不便的长辈，先看看室内台阶。","pics":["r090","r095","r087","r074","r094","r076","r086","r084","r083"],"kind":"room","area":"48–58","floor":"1","v4name":"夏风·悬崖庭院海景·双床房","viewTags":["海景","悬崖"]},{"id":"4103","no":"4103","building":"4","wing":"夏风","full":"夏风·悬崖庭院海景·大床房","bath":"户外浴缸","name":"悬崖庭院海景大床房","bed":"2 米床","tags":["大床房","庭院","浴缸"],"note":"想住夏风的庭院房，偏爱一张 2 米床，可以选这一类。先看第二张照片里的庭院和浴缸。","pics":["r100","r097","r098"],"kind":"room","area":"","floor":"","v4name":"","viewTags":["海景","悬崖"]},{"id":"4201","no":"4201","building":"4","wing":"夏风","full":"夏风·悬崖海景戏水池·大床房","bath":"无","name":"悬崖海景戏水池大床房","bed":"1.8 米床 + 沙发床","tags":["大床房","沙发床","戏水池"],"note":"如果孩子喜欢照片中的小帐篷，请提前确认当日能否布置。沙发床的使用条件也要单独问。","pics":["r102","r105","r104","r106"],"kind":"room","area":"54–60","floor":"2","v4name":"夏风·悬崖海景戏水池·大床房","viewTags":["海景","悬崖"]},{"id":"4202","no":"4202","building":"4","wing":"夏风","full":"夏风·悬崖海景戏水池·大床房","bath":"无","name":"悬崖海景戏水池大床房","bed":"1.8 米床 + 沙发床","tags":["大床房","沙发床","戏水池"],"note":"有 1.8 米床和沙发床。喜欢在房里看海，可以对照白天与夜间照片，再看看沙发旁的通道。","pics":["r108","r121","r112","r119","r118","r110","r114"],"kind":"room","area":"54–60","floor":"2","v4name":"夏风·悬崖海景戏水池·大床房","viewTags":["海景","悬崖"]},{"id":"4203","no":"4203","building":"4","wing":"夏风","full":"夏风·悬崖海景戏水池·大床房","bath":"无","name":"悬崖海景戏水池大床房","bed":"2.4 米床，可拆双床","tags":["双床可调","大床房","戏水池"],"note":"想要戏水池又想分床睡，这间的 2.4 米床可以拆开。需要双床时请在预订前说明。","pics":["r122","r123"],"kind":"room","area":"54–60","floor":"2","v4name":"夏风·悬崖海景戏水池·大床房","viewTags":["海景","悬崖"]},{"id":"4024","no":"4024","building":"4","wing":"夏风","full":"宠物友好 LOFT","bath":"室内泡池","name":"宠物友好 LOFT","bed":"2 米床 + 1.5 米床","tags":["套房 / LOFT","宠物友好","泡池"],"note":"同一套 LOFT 有两张不同宽度的床。带宠物要确认体型、数量、费用和活动范围，带长辈需要先看楼梯。","pics":["q001","q002","q003","q004","q005","q006"],"kind":"room","area":"65","floor":"2","v4name":"夏风·宠物友好·loft·4024","viewTags":[],"photoGroup":"宠物友好 LOFT"},{"id":"4301","no":"4301","building":"4","wing":"夏风","full":"夏风·270°海景露台大床房","bath":"户外浴缸","name":"270°海景露台大床房","bed":"1.8 米床","tags":["大床房","露台","270°","浴缸"],"note":"喜欢转角视野、露台与户外浴缸，可以先看这一间。主床比同楼 4302、4303 窄 20 厘米。","pics":["pick4301","r129","r127","r131","r126","r132","r134","r138"],"kind":"room","area":"45","floor":"3","v4name":"夏风·270°·海景露台·大床房","viewTags":["海景","270°"]},{"id":"4302","no":"4302","building":"4","wing":"夏风","full":"夏风·悬崖海景露台·大床房","bath":"户外浴缸","name":"悬崖海景露台大床房","bed":"2 米床","tags":["大床房","露台","浴缸"],"note":"和 4303 的主床一样宽，也有户外浴缸。很在意露台遮挡和私密性，可以请前台拍一段本间窗外的视频。","pics":["q037","q038","q039","q040"],"kind":"room","area":"45–50","floor":"3","v4name":"夏风·悬崖海景露台·大床房","viewTags":["海景","悬崖"],"photoGroup":"4302、4303"},{"id":"4303","no":"4303","building":"4","wing":"夏风","full":"夏风·悬崖海景露台·大床房","bath":"户外浴缸","name":"悬崖海景露台大床房","bed":"2 米床","tags":["大床房","露台","浴缸"],"note":"想要宽一些的床、看海的露台和户外浴缸，可先看这间。第一张能看到床和露台之间的距离。","pics":["r146","r145","r143","r141"],"kind":"room","area":"45–50","floor":"3","v4name":"夏风·悬崖海景露台·大床房","viewTags":["海景","悬崖"]},{"id":"5101","no":"5101","building":"5","wing":"秋涛","full":"秋涛·悬崖庭院海景·双床房","bath":"户外浴缸","name":"悬崖庭院海景双床房","bed":"1.2 米双床，可合为 2.4 米","tags":["双床可调","庭院","浴缸"],"note":"秋涛楼的庭院双床房，床可合并。想泡澡时，先确认户外浴缸在入住当天能否使用。","pics":["q032","q033","q034","q035","q036"],"kind":"room","area":"","floor":"","v4name":"","viewTags":["海景","悬崖"],"photoGroup":"4101、4102、5101"},{"id":"5102","no":"5102","building":"5","wing":"秋涛","full":"秋涛·悬崖庭院海景·大床房","bath":"无","name":"悬崖庭院海景大床房","bed":"2 米床","tags":["大床房","庭院"],"note":"喜欢庭院、想睡一张 2 米床，可以考虑这一间。需要泡澡可对照同楼 5101 和 5103。","pics":["q041","q042","q043","q044","q045"],"kind":"room","area":"","floor":"","v4name":"","viewTags":["海景","悬崖"],"photoGroup":"5102、5103"},{"id":"5103","no":"5103","building":"5","wing":"秋涛","full":"秋涛·超级悬崖·超大庭院·户外大泡池·海景大床房","bath":"户外泡池","name":"悬崖庭院泡池海景大床房","bed":"两张 1.2 米床，可拼成 2.4 米大床","tags":["双床可调","大床房","庭院","泡池"],"note":"想把时间留给庭院和户外泡池，可以看看这间。两张床可以拼合，分床安排和泡池使用条件请提前问。","pics":["q041","q042","q043","q044","q045"],"kind":"room","area":"","floor":"","v4name":"","viewTags":["海景","悬崖"],"photoGroup":"5102、5103"},{"id":"5201","no":"5201","building":"5","wing":"秋涛","full":"秋涛·超级悬崖·超大戏水池·海景大床房","bath":"无","name":"悬崖大戏水池海景大床房","bed":"2 米床","tags":["大床房","戏水池"],"note":"在意从床上看出去的海景，先看第一张照片。与 5203 床宽相同，窗边座位的布局可以对照实拍。","pics":["r148","r149","r147","r150","r152","r151"],"kind":"room","area":"62–67","floor":"2","v4name":"秋涛·超级悬崖·超大戏水池·海景大床房","viewTags":["海景","悬崖"]},{"id":"5202","no":"5202","building":"5","wing":"秋涛","full":"秋涛·超级悬崖·超大戏水池·海景大床房","bath":"无","name":"悬崖大戏水池海景大床房","bed":"2 米床","tags":["大床房","戏水池"],"note":"与 5201、5203 同类，主床宽 2 米。想确认具体视野、座位与水池位置，请前台发这间的当日实拍。","pics":["q016"],"kind":"room","area":"62–67","floor":"2","v4name":"秋涛·超级悬崖·超大戏水池·海景大床房","viewTags":["海景","悬崖"]},{"id":"5203","no":"5203","building":"5","wing":"秋涛","full":"秋涛·超级悬崖·超大戏水池·海景大床房","bath":"无","name":"悬崖大戏水池海景大床房","bed":"2 米床","tags":["大床房","戏水池"],"note":"想在窗边坐久一点，可以看看床旁的长椅。和 5201 同为 2 米床，建议对照两间的窗边空间。","pics":["r164","r165","r167","r166"],"kind":"room","area":"62–67","floor":"2","v4name":"秋涛·超级悬崖·超大戏水池·海景大床房","viewTags":["海景","悬崖"]},{"id":"5301","no":"5301","building":"5","wing":"秋涛","full":"秋涛·270°海景露台大床房","bath":"户外浴缸","name":"270°海景露台大床房","bed":"1.8 米床","tags":["大床房","露台","270°","浴缸"],"note":"喜欢黄昏时的窗景，可以对照第一张和第二张。想要更宽的床，可以再看 5302。","pics":["r172","r175","r174","r173"],"kind":"room","area":"54","floor":"3","v4name":"秋涛·270°·海景露台·大床房","viewTags":["海景","270°"]},{"id":"5302","no":"5302","building":"5","wing":"秋涛","full":"秋涛·超级悬崖·超大露台·海景·大床房","bath":"户外浴缸","name":"悬崖大露台海景大床房","bed":"2 米床","tags":["大床房","露台","浴缸"],"note":"想要一张 2 米床和大露台，可以先看这间。现有照片以室内为主，露台上的座位和视野可向前台索取近照。","pics":["pick5302","r176","r177","r178"],"kind":"room","area":"61","floor":"3","v4name":"秋涛·超级悬崖·超大露台·海景·大床房","viewTags":["海景","悬崖"]},{"id":"5303","no":"5303","building":"5","wing":"秋涛","full":"秋涛·套房","bath":"浴缸位置待确认","name":"套房","bed":"2.4 米床 + 1.8 米床","tags":["套房 / LOFT","浴缸","露台","日出"],"note":"两张床分别宽 2.4 米和 1.8 米。需要独立睡眠空间时，先确认两个床区有无隔门，以及浴缸具体在哪里。","pics":["r180","r182","r179","pick5303"],"kind":"room","area":"88","floor":"3","v4name":"秋涛·日出露台海景亲子套房·5303","viewTags":["海景","日出"]},{"id":"6101","no":"6101","building":"6","wing":"冬旭","full":"冬旭·日出海景庭院大床房·私汤","bath":"户外泡池","name":"日出海景庭院大床房","bed":"1.8 米床","tags":["大床房","庭院","日出","泡池","私汤"],"note":"想要庭院和户外泡池，又喜欢清晨看海，可以与 6102 一起问。日出可见度取决于季节和天气。","pics":["q017","q018","q019","q020","q021"],"kind":"room","area":"49","floor":"1","v4name":"冬旭·日出海景庭院·大床房·私汤","viewTags":["海景","日出"],"photoGroup":"6101、6102"},{"id":"6102","no":"6102","building":"6","wing":"冬旭","full":"冬旭·日出海景庭院大床房·私汤","bath":"户外泡池","name":"日出海景庭院大床房","bed":"1.8 米床","tags":["大床房","庭院","日出","泡池","私汤"],"note":"与 6101 的床宽和泡池配置相同。对庭院私密性有要求，可让前台从室内朝院子拍张近照。","pics":["q014","q015"],"kind":"room","area":"49","floor":"1","v4name":"冬旭·日出海景庭院·大床房·私汤","viewTags":["海景","日出"]},{"id":"6201","no":"6201","building":"6","wing":"冬旭","full":"冬旭·日出海景露台大床房","bath":"室内浴缸","name":"日出海景露台大床房","bed":"1.8 米床 + 沙发床","tags":["大床房","沙发床","露台","日出","浴缸"],"note":"想在室内泡澡、到露台看海，可以考虑这间。需要沙发床时先核对尺寸和费用。","pics":["q022","q023","q024","q025","q026"],"kind":"room","area":"48–52","floor":"2","v4name":"冬旭·日出海景露台·大床房","viewTags":["海景","日出"],"photoGroup":"6201、6202"},{"id":"6202","no":"6202","building":"6","wing":"冬旭","full":"冬旭·日出海景露台大床房","bath":"室内浴缸","name":"日出海景露台大床房","bed":"1.8 米床 + 沙发床","tags":["大床房","沙发床","露台","日出","浴缸"],"note":"与 6201 同类，有露台、沙发床和室内浴缸。若要挑具体视野，可以请前台拍两间窗边的对比。","pics":["q022","q023","q024","q025","q026"],"kind":"room","area":"48–52","floor":"2","v4name":"冬旭·日出海景露台·大床房","viewTags":["海景","日出"],"photoGroup":"6201、6202"},{"id":"6203","no":"6203","building":"6","wing":"冬旭","full":"冬旭·日出海景露台双床房·阳光房泡池私汤","bath":"泡池（位置请确认）","name":"日出海景露台双床房","bed":"1.2 米双床，可合为 2.4 米","tags":["双床可调","露台","日出","泡池","私汤"],"note":"可拼合的双床配露台。房名写有阳光房，想了解泡池的遮挡和保温条件，建议先看现场近照。","pics":["q027","q028","q029","q030","q031"],"kind":"room","area":"","floor":"","v4name":"","viewTags":["海景","日出"],"photoGroup":"6203、6204"},{"id":"6204","no":"6204","building":"6","wing":"冬旭","full":"冬旭·日出海景露台双床房·阳光房泡池私汤","bath":"泡池（位置请确认）","name":"日出海景露台双床房","bed":"1.2 米双床，可合为 2.4 米","tags":["双床可调","露台","日出","泡池","私汤"],"note":"想分开睡、又想在露台看海，可与 6203 一起问。预订前确认泡池的位置、使用时间与放水方式。","pics":["q027","q028","q029","q030","q031"],"kind":"room","area":"","floor":"","v4name":"","viewTags":["海景","日出"],"photoGroup":"6203、6204"},{"id":"6401","no":"6401–02","building":"6","wing":"冬旭","full":"冬旭·日出海景双卧套房+豪华客厅","bath":"室内浴缸（6402）","name":"日出海景双卧套房带客厅","bed":"1.8 米床 + 2 米床","tags":["套房 / LOFT","日出","浴缸"],"note":"希望分卧室休息，又想在客厅一起聊天，可以先看这套。两间卧室的床宽不同，请提前确认卫浴分布。","pics":["q007","q008","q009","q010","q011","q012","q013"],"kind":"room","area":"115","floor":"4","v4name":"冬旭·日出海景双卧套房+豪华客厅","viewTags":["海景","日出"]},{"id":"v2","no":"包栋","building":"4","wing":"夏风","full":"夏风九房别墅包栋","name":"九房别墅包栋","bed":"9间卧室：3张大床、6张特大床","bath":"需确认","tags":["包栋"],"note":"九间卧室分布在哪几层？如果有长辈同行，可先问哪几间出入台阶少。","pics":[],"bedrooms":9,"kind":"villa","area":"620","floor":"1–3","v4name":"夏风九房别墅包栋","viewTags":[]},{"id":"v12","no":"包栋","building":"5","wing":"秋涛","full":"秋涛九房别墅包栋","name":"九房别墅包栋","bed":"9间卧室：2张大床、8张特大床（平台标注，需确认）","bath":"需确认","tags":["包栋"],"note":"九间卧室共列出十张床。分房前可请前台发一份每间的床型和床宽。","pics":[],"bedrooms":9,"kind":"villa","area":"680","floor":"1–3","v4name":"秋涛九房别墅包栋","viewTags":[]},{"id":"v22","no":"包栋","building":"6","wing":"冬旭","full":"冬旭八房包栋","name":"八房包栋","bed":"5张大床、2张特大床（平台标注，需确认）","bath":"浴缸（使用条件请确认）","tags":["包栋","浴缸"],"note":"八房方案中只列出七张床。请先向前台核对每间的床位和包栋范围。","pics":["q046","q047","q048","q049","q050"],"bedrooms":8,"kind":"villa","area":"741","floor":"1–3","v4name":"冬旭八房包栋","viewTags":[],"photoGroup":"六栋包栋"},{"id":"o0","no":"待确认","building":"5","wing":"秋涛","full":"秋涛·超级悬崖·超大庭院·户外大泡池·海景双床房","name":"悬崖庭院泡池海景双床房","bed":"2张单人床","bath":"户外泡池（使用条件请确认）","tags":["双床房","庭院","泡池"],"note":"请确认可安排的房号、分床方式，以及户外泡池的开放时间和收费。","pics":[],"kind":"offer","area":"70","floor":"1","v4name":"秋涛·超级悬崖·超大庭院·户外大泡池·海景双床房","viewTags":["海景","悬崖"]},{"id":"o8","no":"待确认","building":"2","wing":"春屿","full":"春屿·日出270°·海景露台·大床房","name":"日出 270° 海景露台大床房","bed":"1张大床","bath":"浴缸（使用条件请确认）","tags":["大床房","浴缸","露台","日出","270°"],"note":"请确认房号和露台朝向。日出可见度取决于季节和天气。","pics":[],"kind":"offer","area":"45","floor":"3","v4name":"春屿·日出270°·海景露台·大床房","viewTags":["海景","日出","270°"]},{"id":"o11","no":"待确认","building":"5","wing":"秋涛","full":"秋涛·日出海景庭院·大床房","name":"日出海景庭院大床房","bed":"1张特大床","bath":"需确认","tags":["大床房","庭院","日出"],"note":"请确认对应房号，想看日出可请前台发一张庭院朝向的近照。","pics":[],"kind":"offer","area":"72","floor":"1","v4name":"秋涛·日出海景庭院·大床房","viewTags":["海景","日出"]},{"id":"o14","no":"待确认","building":"5","wing":"秋涛","full":"秋涛·日出海景·超大阳台·特大床房","name":"日出海景大阳台特大床房","bed":"2张单人床、1张特大床（平台标注，需确认）","bath":"需确认","tags":["大床房","阳台","日出"],"note":"请确认两张单人床与特大床能否同时使用，以及可住人数。","pics":[],"kind":"offer","area":"60","floor":"3","v4name":"秋涛·日出海景·超大阳台·特大床房","viewTags":["海景","日出"]},{"id":"o16","no":"待确认","building":"2","wing":"春屿","full":"春屿·日出海景阳台·大床房","name":"日出海景阳台大床房","bed":"1张大床","bath":"需确认","tags":["大床房","阳台","日出"],"note":"请确认对应房号、阳台大小和视野，日出可见度取决于季节和天气。","pics":[],"kind":"offer","area":"45","floor":"3","v4name":"春屿·日出海景阳台·大床房","viewTags":["海景","日出"]},{"id":"o20","no":"待确认","building":"","wing":"楼栋待确认","full":"悬崖海景庭院·大床房","name":"悬崖海景庭院大床房","bed":"1张特大床","bath":"需确认","tags":["大床房","庭院"],"note":"楼栋与房号未注明。请先确认所在楼栋、房间面积和庭院视野。","pics":[],"kind":"offer","area":"45–53","floor":"1","v4name":"悬崖海景庭院·大床房","viewTags":["海景","悬崖"]},{"id":"o24","no":"待确认","building":"6","wing":"冬旭","full":"冬旭·日出海景露台·双床房","name":"日出海景露台双床房","bed":"2张单人床、1张沙发床","bath":"需确认","tags":["双床房","沙发床","露台","日出"],"note":"请确认房号、沙发床尺寸、使用费用及可住人数。","pics":[],"kind":"offer","area":"52","floor":"2","v4name":"冬旭·日出海景露台·双床房","viewTags":["海景","日出"]}];
 const captions={"r013":"床边落地窗与户外座椅","r005":"床区与室内台阶","r007":"休息区与书桌","r010":"石墙旁的洗手台","r011":"窗边床头与吊灯","r015":"窗边沙发与抬高的床区","r019":"石墙床头与浴缸","r023":"洗手台与收纳区","r021":"床区旁的台阶与沙发","r025":"床区、台阶与窗边沙发","r027":"从床边看休息区与落地窗","r033":"从床边看海面","r035":"床铺与窗边休息区","r037":"户外水池与海湾","r029":"转角窗与房间全貌","r038":"洗手台与淋浴间","r047":"床边、落地窗与室外水池","r043":"从窗边看床与沙发","r046":"从床尾方向看窗外海面","r050":"床区与窗边休闲椅","r052":"书桌、座椅与墙面置物架","r054":"洗手台与淋浴间","r058":"从床边看转角海景与躺椅","r056":"床区与临窗座椅","r059":"露台躺椅与海面","r060":"露台另一侧的山坡与海湾","r061":"床区与窗边休闲椅","r062":"从窗边看床头隔断","r064":"洗手台与房门一侧","r063":"床边藤编小凳与灯具","r065":"主床与临窗休息区","r068":"另一处床位与动物摆件","r066":"床、座椅与通道","r069":"洗手台与淋浴区","r090":"石墙床区、室内台阶与沙发","r095":"户外浴缸与落地窗","r087":"从沙发方向看床区和书桌","r074":"石墙与洗手台","r094":"从室外浴缸旁看室内座位","r076":"床边吊灯与临窗休息区","r086":"书桌与圆镜","r084":"通往洗浴区的过道","r083":"圆镜与床头细节","r100":"休息区、台阶与床区","r097":"临海庭院、桌椅与浴缸","r098":"洗手台与圆镜","r102":"床区、帐篷和窗边空间","r105":"夜间帐篷与落地窗","r104":"夜间窗边床铺","r106":"床边灯光与休息区","r108":"床铺、沙发与窗外水池一角","r121":"夜间从床边看落地窗","r112":"床头与后方洗漱区","r119":"两处洗手台","r118":"夜间沙发、书桌与床铺","r110":"沙发与床侧通道","r114":"窗旁书桌与挂镜","r122":"床、沙发与落地窗","r123":"从窗边看沙发与书桌","r129":"临窗床位与户外座椅","r127":"从床边看室外浴缸","r131":"床区与书桌","r126":"露台与床头隔断","r132":"窗边座椅","r134":"书桌与圆镜","r138":"镜中所见的露台和浴缸","r146":"从床边看露台浴缸与海面","r145":"从窗侧看床与沙发","r143":"沙发、床区与书桌","r141":"床区与靠墙书桌","r148":"从床边看海景与室内休息区","r149":"床区与另一侧沙发","r147":"落地窗与对岸山景","r150":"窗边沙发与茶几","r152":"从休息区看床边和海湾","r151":"临窗休息区与海面","r164":"临窗长椅与床区","r165":"从沙发看床铺与书桌","r167":"洗手台与卫浴区","r166":"书桌圆镜与床头灯","r172":"转角落地窗、床铺与海景","r175":"白天的床区与休闲椅","r174":"从床边看露台与海面","r173":"傍晚的床区与灯光","r176":"床铺、长凳与书桌","r177":"从书桌一侧看床与通道","r178":"洗手台与卫浴区","r180":"床区、浴缸与窗外海面","r182":"另一处床位与投影设备","r179":"从床边看露台与桌椅","p001":"临窗餐桌与窗外泳池、海面","p014":"薄雾山坡前的白色客房楼和水池","p016":"航拍夕会楼群、草顶和水池","p023":"临海落地窗旁的沙发休息区","p027":"俯瞰泳池、海湾和对岸村落","p028":"海景泳池、扶梯与池畔躺椅","p036":"暖光下沿崖排列的白楼和池畔露台","p038":"从沙滩望向岩岸和白色楼群","p040":"傍晚亮灯的白色楼群、岩壁与蓝色水池","p147":"弧形白墙庭院与对岸村落","leftcoast":"左岸公路 · 临海的弯道","lighthouse":"六井潭 · 日出时的灯塔","jihu":"基湖沙滩 · 夏季的海滨浴场","tiana":"田岙村 · 华灯初上的海湾","bianjiao":"边礁村 · 从空中看海边的村落","exhibit":"嵊泗县博物馆 · 东海渔场展厅","p074":"挑高天井、沙发与仙人掌","dish5":"嵊泗风味 · 雪菜大黄鱼","dish6":"清蒸带鱼","dish7":"嵊泗风味 · 葱油梭子蟹","dish8":"嵊泗风味 · 墨鱼大烤","dish9":"嵊泗风味 · 蒜蓉贻贝","dish10":"鲳鱼烧年糕","dish11":"水煮辣螺","dish12":"舟山呛虾","dish16":"嵊泗风味 · 沙鳗炖芋艿","dish18":"嵊泗风味 · 虎头鱼炖豆腐","dish21":"嵊泗风味 · 海鲜面","dish22":"嵊泗风味 · 海鲜炒面疙瘩","dish24":"嵊泗风味 · 嵊泗带鱼饭","viewG7":"六井潭的白灯塔 · 晴天的白色灯塔、礁石与碧色海面","viewM7":"和尚套临海步道 · 面海的木栈道，沿山崖转向海湾","viewE2":"和尚套海崖 · 亭子下方的崖壁与临海栈道","viewJ7":"和尚套海岸 · 海角临崖建筑和山体旁的步道","viewH2":"从空中看基湖沙滩（右侧） · 云下的两侧海湾，右侧是基湖沙滩","viewL7":"夏日的基湖沙滩 · 沙滩彩伞与夏日人潮","viewE4":"海边的左岸公路 · 沿海弯道、红色路面和对面山村","viewN7":"会城海边的弯道 · 路标与转弯处的海面","viewI7":"田岙全景 · 俯瞰田岙村落、沙滩和两侧山体","viewI10":"田岙村的彩墙 · 田岙村内的彩墙和广场入口","viewD12":"边礁村的彩色房子 · 彩色民居与近岸小岛","viewO7":"县博物馆入口 · 馆名立柱与弧形入口雨棚","viewO9":"展厅一角 · 木色格栅下的展厅与陈列柜","viewO11":"馆内陈列的陶器 · 展柜中的陶器近景","p002":"从夕会餐厅望向海湾和对岸的白色村屋","jinsha":"入夜前的基湖金沙路海鲜街","caiyuanMarket":"嵊泗县中心农贸市场的早市与海鲜摊位","p003":"斜阳照在山坡与客房白墙上","p010":"从白墙和台阶之间望向海面","p022":"窗外的藤椅、泳池与对岸村庄","p032":"海湾对岸的白色村落和山坡","p033":"沿着海湾转入村子的公路","p043":"白墙和水池间的海平线","q001":"卧室与海湾转角窗","q002":"挑空客厅与落地窗","q003":"楼梯与沙发区","q004":"主卧全景","q005":"另一处床位与弧形墙洞","q006":"窗边淋浴区","q007":"临海客厅与休息区","q008":"落地窗旁的卧室","q009":"另一间卧室与窗边浴缸","q010":"清晨从床边望向海面","q011":"客厅全景","q012":"从座椅旁看海湾","q013":"洗手台与淋浴区","q014":"沙发区与抬高的床区","q015":"庭院一侧的窗景与洗手台","q016":"透过玻璃门看戏水池与海面","q017":"从床边看庭院与海湾","q018":"庭院的露天座位","q019":"卧室与窗边休息区","q020":"石墙旁的室外泡池","q021":"圆镜洗手台","q022":"窗边浴缸与海景露台","q023":"露台座椅与海湾视野","q024":"床区、沙发与浴缸","q025":"从沙发旁看露台","q026":"洗手台与卫浴隔间","q027":"双床与临海阳光房","q028":"阳光房里的泡池和座椅","q029":"床区与窗边休息角","q030":"泡池一侧的海湾视野","q031":"床尾与书桌","q032":"窗前休息区与抬高的床区","q033":"从床旁望向庭院和海面","q034":"石墙旁的双床布置","q035":"临海庭院的户外浴缸","q036":"卫浴间与洗手台","q037":"落地窗前的沙发与露台","q038":"露台侧面的海景","q039":"床区与窗边小桌","q040":"洗手台与卫浴入口","q041":"床边台阶与庭院视野","q042":"床区与下沉式沙发区","q043":"石墙外的海湾与庭院","q044":"沙发、台阶与床区的高差","q045":"落地窗旁的休息区","q046":"临海建筑外观","q047":"晨光下的会客区","q048":"窗边长桌与海面","q049":"室外水景与对岸村落","q050":"临海露台的清晨","pick5302":"从床边看露台与海面","pick4301":"转角窗与海湾","pick2302":"从床区看向露台","pick2303":"临窗休息区与露台","pick5303":"床边浴缸与露台座椅"};
 const sources={
  booking:'https://www.ssky123.com/index/index.html',today:'https://www.ssky123.com/ship_today',phone:'https://ssky123.com/station_phone',rule:'https://www.ssky123.com/news/57',hz:'https://sdxw.iqilu.com/share/YS0yMS0xNzA0OTg2Ng==.html',zs:'https://epaper.wifizs.cn/zsrb/2026-01/09/content_99236803.html',room:'https://hk.trip.com/hotels/shengsi-hotel-detail-120878434/xihui-cliff/',ctrip:'https://hotels.ctrip.com/hotels/120878434.html',intro:'https://ssnews.zjol.com.cn/ssnews/system/2024/07/02/034666797.shtml',road:'https://www.mot.gov.cn/xinwen/jiaotongyaowen/202609/t20260915_4224313.html',village:'https://ssnews.zjol.com.cn/ssnews/system/2024/09/04/034725443.shtml',museum:'https://ssnews.zjol.com.cn/ssnews/system/2025/09/05/035044765.shtml',beach:'https://ssnews.zjol.com.cn/ssnews/system/2025/04/09/034923291.shtml'
@@ -1566,7 +1990,7 @@ function renderPage(page){
  if(page==='service'){$('service').innerHTML=contact();mountDesk()}
  if(page==='about')$('about').innerHTML=about();
  if(page==='stay')$('stay').innerHTML=stay();
- refreshCompare();syncSaves();window.scrollTo(0,0);updateHeader()
+ refreshCompare();syncSaves();window.scrollTo(0,0);window.resumeView61?.(page);updateHeader()
 }
 function openPath(h){
  const [k,a,b]=h.split('/');
@@ -1579,7 +2003,7 @@ function openPath(h){
  go(k==='contact'?'service':k)
 }
 function loadRoute(){
- const raw=location.hash.slice(1),[k,a,b]=raw.split('/');
+ const raw=location.hash.slice(1).replace(/^(room|compare)\/(.*)$/,(_,mode,ids)=>mode+'/'+ids.split('-').map(roomAlias61).join('-')),[k,a,b]=raw.split('/');
  if(k==='room'||k==='compare'){
    renderPage('rooms');
    if(k==='room'){const r=records.find(t=>t.id===a||(a==='6402'&&t.id==='6401'));if(r)roomDetail(r.i)}
@@ -1592,7 +2016,6 @@ function loadRoute(){
 }
 function startV6(){
  document.querySelectorAll('[data-pic]').forEach(x=>x.src=x.classList.contains('scene')?media[x.dataset.pic]:thumb[x.dataset.pic]);
- $('highlightRooms').innerHTML=[['5301','转角窗前看海'],['4102','庭院里的双床房'],['2303','和家人住套房']].map(([id,t])=>{const r=records.find(r=>r.id===id);return `<button onclick="location.hash='room/${id}'">${r.pics.length?`<img alt="${esc(r.wing+' '+roomPhotoTitle(r))}" loading="lazy" src="${thumb[r.pics[0]]||media[r.pics[0]]}">`:''}<small>${r.wing}　${r.no}${r.pics.length&&roomPhotoGroup(r)?' · 房型参考':''}</small><b>${t}</b></button>`}).join('');
  const s=getStore('xihui51-dates',null);
  if(s&&s.in>=today&&s.out>s.in)setStay(s);
  for(let id of ['checkin','checkout','children','adults'])$(id).addEventListener('change',()=>putStore('xihui51-dates',currentStay()));
@@ -1644,7 +2067,7 @@ function turnPhoto(el,step){
  const group=el.closest('.galleryV6'),keys=group.dataset.images.split(','),idx=(+group.dataset.current+step+keys.length)%keys.length;
  group.dataset.current=idx;const k=keys[idx],img=group.querySelector('img');img.src=media[k];img.alt=group.dataset.label+(captions[k]||'照片');
  group.querySelector('small').textContent=(idx+1)+' / '+keys.length+'　⤢';
- group.querySelector('figcaption span').textContent=img.alt
+ group.querySelector('figcaption span').textContent=img.alt;window.trackDetail61?.()
 }
 function zoomThis(el){const g=el.closest('.galleryV6');photoZoom(g.dataset.images.split(','),+g.dataset.current,g.dataset.label)}
 let sliding=null;
@@ -1660,17 +2083,19 @@ function photoZoom(keys,n=0,lead=''){
  d.onclose=()=>d.remove();document.body.append(d);paint(0);d.showModal()
 }
 const storeKey='xihui51-favorites';
+function roomAlias61(id){return id==='4204'?'4024':id}
 let favorites=getStore(storeKey,[]);if(!Array.isArray(favorites))favorites=[];
+favorites=[...new Set(favorites.map(k=>k==='room-4204'?'room-4024':k))];
 function available(){
  return [...records.map(r=>({type:'room',id:r.id,name:r.title,text:r.bed})),...V6Guide.spotInfo().map(x=>({...x,type:'spot'})),...V6Food.info().map(x=>({...x,type:'food'}))]
 }
 function saveButton(type,id){
  const key=type+'-'+id,on=favorites.includes(key);
- return `<button type="button" class="textlink v6-save" data-fav="${esc(key)}" aria-pressed="${on}" onclick="toggleFav(this.dataset.fav)">${on?'♥ 已收藏':'♡ 收藏'}</button>`
+ return `<button type="button" class="textlink v6-save" data-fav="${esc(key)}" aria-pressed="${on}" onclick="toggleFav(this.dataset.fav)"><svg class="islandHeart61" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 20.5 4.1 12.7C-1.5 6.9 6.4-.8 12 5.8 17.6-.8 25.5 6.9 19.9 12.7Z"/></svg><span>${on?'已收藏':'收藏'}</span></button>`
 }
 function syncSaves(){
  $('saveDot').hidden=!favorites.length;
- document.querySelectorAll('[data-fav]').forEach(b=>{let on=favorites.includes(b.dataset.fav);b.setAttribute('aria-pressed',on);b.textContent=on?'♥ 已收藏':'♡ 收藏'})
+ document.querySelectorAll('[data-fav]').forEach(b=>{let on=favorites.includes(b.dataset.fav);b.setAttribute('aria-pressed',on);const label=b.querySelector('span');if(label)label.textContent=on?'已收藏':'收藏'})
 }
 function toggleFav(k){
  const on=favorites.includes(k);if(on)favorites=favorites.filter(x=>x!==k);else favorites.push(k);
@@ -1767,9 +2192,6 @@ function readStay(){
  const s={in:$('newIn').value,out:$('newOut').value,adults:$('newAdults').value,children:$('newChildren').value};
  if(s.in<localDate(new Date())||s.out<=s.in){toast('请检查入住与退房日期');return null}
  setStay(s);putStore('xihui51-dates',s);return s
-}
-function editStay(){
- showSheet('YOUR STAY',`<h2>哪天到岛上？</h2>${fields(currentStay())}<p class="sub">日期与人数会带入新的询房消息。房态和可住人数需由前台确认。</p><button class="primary" onclick="if(readStay())closeModal()">确认日期与人数</button>`)
 }
 
 // 首页及两个询房表单沿用同一组人数选项，人数仅用于询价。
@@ -1935,6 +2357,8 @@ function saveBooking(){
 function showBookingSummary(){
  if($('bookingSaved'))$('bookingSaved').textContent=draft?draft.in+' 至 '+draft.out+' · '+draft.room:'房价和余房需向前台确认。'
  $('myDraft').textContent=draft?'询房草稿 ↗':'请前台帮选 ↗'
+ const newRequest=document.querySelector('#roomList .empty-inquiry');
+ if(newRequest)newRequest.hidden=!draft;
  if($('deskDraft'))$('deskDraft').textContent=draft?'查看询房草稿':'询问房价和余房'
 }
 function messageText(d){
@@ -1982,6 +2406,7 @@ records.forEach((r,i)=>{
  r.facts=new Set([...r.tags,...r.viewTags,r.wing,...(r.floor==='1–3'?['1层','2层','3层']:r.floor?[r.floor+'层']:[])]);
 });
 const lookupRoom=id=>records.find(r=>r.id===String(id));
+if(draft?.id==='4204'){const pet=records.find(r=>r.id==='4024');draft={...draft,id:pet.id,index:pet.i,room:pet.title}}
 const priority=r=>featured.includes(r.id)?featured.indexOf(r.id):r.pics.length?10:r.kind==='offer'?40:20;
 const areaOf=r=>r.area?r.area+' ㎡':'待确认',levelOf=r=>r.floor?r.floor+' 层':'待确认';
 const itemCode=r=>r.kind==='villa'?r.wing+'包栋':r.kind==='room'?r.no:r.wing+'房型';
@@ -1994,10 +2419,6 @@ function allLodgings(wing){
 function setBrowse(v){
  if(v==='no'&&roomFilter.includes('包栋'))resetRooms(false);
  browse=v;$('roomSearch').value='';renderRooms()
-}
-function chooseFromHome(){
- if(!$('rooms').classList.contains('active'))window.addEventListener('hashchange',()=>openFinder(),{once:true});
- allLodgings()
 }
 function getPrefNames(){return [wingChoice,floorChoice,...roomFilter].filter(Boolean).map(asLabel)}
 function active(w,f,t){return [w,f,...t].filter(Boolean)}
@@ -2104,9 +2525,9 @@ function renderRooms(){
   html+=list.length?`<details class="extraGroup"><summary>另有 ${extra.length} 个房型待确认房号</summary>${offers}</details>`:`<div class="extraGroup">${offers.replace('，可能与上方客房重合','')}</div>`
  }
  if(!html&&near.length){
-  html=`<div class="nearHead"><div class="row"><h2>相近选择</h2><button class="textlink" onclick="openFinder()">调整条件 ↗</button></div></div>`+near.map(opt=>roomCard([opt.r],opt)).join('')
+  html=`<div class="nearHead"><div class="row"><h2>相近选择</h2></div></div>`+near.map(opt=>roomCard([opt.r],opt)).join('')
  }
- if(!html)html=`<div class="card pad empty"><h3>暂时没有匹配项</h3><p>请检查房号，或减少筛选条件。</p><button class="secondary" onclick="resetRooms()">清除筛选</button><button class="textlink" onclick="book()">请前台帮选　↗</button></div>`;
+ if(!html)html=`<div class="card pad empty"><h3>暂时没有匹配项</h3><p>请检查房号，或减少筛选条件。</p>${chosen.length?"":`<button class="secondary" onclick="resetRooms()">清除筛选</button>`}<button class="textlink empty-inquiry" onclick="book()" ${draft?"":"hidden"}>请前台帮选　↗</button></div>`;
  $('roomList').classList.toggle('villaMode',whole);
  $('roomList').innerHTML=html;refreshCompare();showBookingSummary()
 }
@@ -2129,11 +2550,7 @@ function roomPhotoTitle(r){
 }
 function roomPhotoLead(r){return roomPhotoTitle(r)+'　'}
 function roomPhotoChoice(r){return r.no+'，'+roomPhotoKind(r)}
-function roomPhotoCover(r){
- if(!r.pics.length)return '';
- const k=r.pics[0],title=roomPhotoTitle(r);
- return `<button class="listing-photo" onclick="roomDetail(${r.i})" aria-label="查看${esc(r.title)}，${esc(roomPhotoKind(r))}"><img alt="${esc(title+'　'+(captions[k]||r.name))}" loading="lazy" src="${thumb[k]||media[k]}"><span>${esc(title)}　/　${r.pics.length} 张</span></button>`
-}
+function roomPhotoCover(r){return cardAlbum61(r)}
 function roomPhotoCompare(r){
  if(!r.pics.length)return '暂无';
  return `<button class="photoChoice61" onclick="photoZoom(records[${r.i}].pics,0,roomPhotoLead(records[${r.i}]))" aria-label="查看${esc(r.title)}，${esc(roomPhotoTitle(r))}，${r.pics.length} 张">${roomPhotoKind(r)}<small>${r.pics.length} 张 ›</small></button>`
@@ -2147,7 +2564,7 @@ function roomCard(cards,opt){
  <div class="listing-body"><div class="row"><span class="wing">${villa?'整栋 · '+r.bedrooms+' 间卧室':r.wing+(offer?' · 待确认':'　·　'+r.no)}</span><div class="miniActs">${saveButton('room',r.id)}<button class="compare-toggle" data-compare="${i}" onclick="toggleCompare(${i})">＋ 对比</button></div></div>
  <button class="room-name" onclick="roomDetail(${i})">${name}</button>
  <div class="roomFacts">${sizeLine(r)}${villa?'':`<span>${r.bed}</span>`}</div>
- ${villa?`<p class="villaHint">${r.note}</p>`:r.bath==='无'||r.bath==='需确认'?'':`<p class="bathLine">${r.bath}</p>`}
+ ${villa?`<p class="villaHint">${r.note}</p>`:cardFacts61(r)}
  ${cards.length>1?`<div class="unitSwitch"><span>同型房号</span>${cards.map(t=>`<button aria-pressed="${t.id===r.id}" aria-label="${esc(roomPhotoChoice(t))}" onclick="pickUnit(this,'${t.id}','${cards.map(c=>c.id).join(',')}')">${t.no}</button>`).join('')}</div>`:''}
  ${r.pics.length||villa||offer?'':'<p class="nopic">本间暂无实拍，可向前台索取。</p>'}
  <div class="card-actions"><button class="textlink" onclick="roomDetail(${i})">${r.pics.length?(roomPhotoGroup(r)?'参考图与详情':'实拍与详情'):villa?'包栋详情':'房型详情'}　↗</button><button class="ask" onclick="book(${i})">${villa?'询问包栋价':offer?'核对房型':'询问房价'}</button></div>
@@ -2169,7 +2586,7 @@ function roomDetail(i,back=''){
  const facts=[['床位',r.bed],['景观',r.viewTags.join(' · ')],['特色',roomSpace(r)],['浴缸 / 泡池',villa?'':r.bath]];
  showSheet(tag,`${view}<div class="row"><h2 class="detail-title">${villa?r.full:r.name}</h2>${saveButton('room',r.id)}</div>
  ${same.length>1?`<div class="unitSwitch"><span>同型房号</span>${same.map(x=>`<button aria-pressed="${r.i===x.i}" aria-label="${esc(roomPhotoChoice(x))}" onclick="roomDetail(${x.i},'${back}')">${x.no}</button>`).join('')}</div>`:''}
- ${r.pics.length?photoStrip(r.pics,0,roomPhotoLead(r)):'<p class="sub">可向前台索取近期实拍。</p>'}
+ ${r.pics.length?photoStrip(r.pics,roomDeck61.current(r),roomPhotoLead(r)):'<p class="sub">可向前台索取近期实拍。</p>'}
  <div class="sizeTable"><div><small>参考面积</small><strong>${areaOf(r)}</strong></div><div><small>楼层</small><strong>${levelOf(r)}</strong></div><div><small>${villa?'卧室':'楼栋'}</small><strong>${villa?r.bedrooms+' 间':r.building?r.wing:'待确认'}</strong></div></div>
  <div class="detail-list smallFacts">${facts.filter(x=>x[1]).map(([k,t])=>`<p><b>${k}</b><span>${t}</span></p>`).join('')}</div>
  <details class="roomMore"><summary>入住提示</summary><p>${r.note}</p><p>${tip}</p><div class="row">${link('ctrip','在携程看房态')}${readOn('service','联系前台')}</div></details>
@@ -2212,9 +2629,9 @@ function openCompare(){
  <table class="n${list.length}"><colgroup><col class="labels51"><col span="${list.length}"></colgroup>
  <thead><tr><th scope="col">${allVillas?'楼栋':list.some(r=>r.kind!=='room')?'楼栋':'房号'}</th>
  ${list.map(r=>`<th scope="col"><button onclick="roomDetail(${r.i},'compare')">${r.kind==='room'?r.wing+' '+r.no:r.wing} <span>›</span></button></th>`).join('')}</tr></thead>
- <tbody>${rows.map(row).join('')}
- ${list.some(r=>r.pics.length)?`<tr><th scope="row">照片</th>${cells(roomPhotoCompare)}</tr>`:''}
- <tr><th scope="row">咨询</th>${cells(r=>`<button onclick="book(${r.i})">${r.kind==='villa'?'问这栋':'问这间'}</button>`)}</tr>
+ <tbody>
+ ${list.some(r=>r.pics.length)?`<tr class="sight61"><th scope="row">照片</th>${cells(comparePhotos61)}</tr>`:''}
+ ${rows.map(row).join('')}<tr><th scope="row">咨询</th>${cells(r=>`<button onclick="book(${r.i})">${r.kind==='villa'?'问这栋':'问这间'}</button>`)}</tr>
  </tbody><tfoot><tr><th></th>${cells(r=>`<button aria-label="移除${itemCode(r)}" onclick="removeOne(${r.i})">移除 ×</button>`)}</tr></tfoot></table>
  <div class="sticky-cta"><button class="primary" onclick="compareAsk()">一起问前台</button></div></div>`)
 }
@@ -2579,7 +2996,7 @@ function routeMarkup(){
  <div class="g6-row"><button class="textlink" onclick="V6Guide.routeTarget('food/sea')">看看嵊泗风味 ↗</button><button class="textlink" onclick="go('tips')">游玩注意事项 ↗</button></div>
  <details class="g6-credit"><summary>封面照片来源</summary>${attribution([key])}</details>
  </div></div>
- <button class="secondary" onclick="V6Guide.spots()">看看岛上的七处风景　→</button>`;
+<button type="button" class="textlink readNext61" onclick="V6Guide.spots()">看看岛上的七处风景 <span aria-hidden="true">→</span></button>`;
 }
 function switchPlan(period,who,focus){
  if(!plans.some(x=>x[0]===period))return;
@@ -2620,7 +3037,7 @@ function spotsMarkup(){
  return `${choice('placeTabs',regionFilters.map(v=>[v,v]),region,'filter','按目的地筛选')}
  <div id="places">${postcard.filter(x=>region==='全部'||regionTypes[x[0]]===region).map(spotCard).join('')}</div>
  <div class="g6-row"><button class="textlink" onclick="V6Guide.routeTarget('food/where')">在岛上吃顿饭 ↗</button><button class="textlink" onclick="go('tips')">出门前的提醒 ↗</button></div>
- <button class="secondary" onclick="V6Guide.backPlan()">安排岛上行程　→</button>`;
+<button type="button" class="textlink readNext61" onclick="V6Guide.backPlan()">安排岛上行程 <span aria-hidden="true">→</span></button>`;
 }
 function coastTrip(id,place){
  const [dest,tip]=coastTrips[id];
@@ -2663,7 +3080,7 @@ function renderGuide(){
  const listing=state.section==='spots';
  $('guide').innerHTML=`<div class="section g6-page">
  <div class="g6-row g6-top"><h1>${listing?'本岛游玩':'岛上行程'}</h1>
- <button class="textlink" onclick="V6Guide.${listing?'backPlan':'spots'}()">${listing?'行程推荐':'本岛游玩'}　↗</button>
+ <button class="textlink" title="${listing?'安排岛上行程':'看看岛上的七处风景'}" onclick="V6Guide.${listing?'backPlan':'spots'}()">${listing?'行程推荐':'本岛游玩'}　↗</button>
  </div>
  <div id="g6Body">${listing?spotsMarkup():routeMarkup()}</div>
  </div>`;
@@ -2807,7 +3224,7 @@ function warning(){
  <small>照片版权归原权利人所有。景点与菜品照片的出处见上方署名及原文链接。</small></details>`
 }
 function masthead(){
- return `<div class="f6-heading"><h1>海岛寻味</h1><button class="textlink" onclick="showSavedIsland()">我的收藏　↗</button></div>
+ return `<div class="f6-heading"><h1>海岛寻味</h1></div>
  <div class="f6-nav" role="group" aria-label="海岛寻味">${menuGroups.map(([k,name])=>`<button type="button" id="f6-tab-${k}" class="tab ${k===tab?'on':''}" aria-pressed="${k===tab}" onclick="V6Food.jump('${k}')">${name}</button>`).join('')}</div>`
 }
 function mapLink(name,address){
@@ -2875,18 +3292,20 @@ function renderFood(){
 }
 function openHotel(){
  showSheet('XIHUI / DINING',`<div class="f6-sheet">
- <div role="group" aria-label="查看夕会餐厅两张窗边实拍">${photoStrip(['p001','p002'],1)}</div>
- <div class="f6-credit">餐厅实拍 · 夕会悬崖酒店</div>
  <div class="f6-line"><span class="f6-loc">夕会餐厅　/　会城村</span>${save('hotel')}</div>
- <h2>在夕会用餐</h2><p>${hotelText}</p>
+ <h2>在夕会用餐</h2>
  <label for="f6-inquiry">用餐询问 · 可修改人数、时间和忌口</label>
  <textarea id="f6-inquiry" rows="6">${esc(mealQuestion())}</textarea>
  <button type="button" class="primary" onclick="copyText($('f6-inquiry').value)">复制用餐询问</button>
  <div class="desk follow">
  <div><h3>联系夕会前台</h3><a href="tel:19558039256" class="tel">195 5803 9256</a>
  <p>扫码添加微信，也可以发到入住服务群。</p></div>
- <img class="qr" src="${media.wechat}" alt="夕会悬崖酒店前台微信二维码" width="196" height="196">
- </div>${warning()}</div>`)
+ ${deskCode()}
+ </div>
+ <details class="f6-more meal-info"><summary>餐厅实拍 · 夕会悬崖酒店</summary>
+  <div role="group" aria-label="查看夕会餐厅两张窗边实拍">${photoStrip(['p001','p002'],1)}</div>
+<p>${hotelText}</p></details>
+ ${warning()}</div>`)
 }
 function venueCard(id){
  const [name,area,address,tip,ref,refName]=outlets.get(id).row
@@ -3197,6 +3616,8 @@ function ferryRoute(){
       <p class="ff-notice">船期、预售和退改规则请以当日客运公告和订单为准。</p>
     </div>
   </div>
+      <div class="prep61">${action('行前提醒 ›',"go('tips')")}
+      <details class="ff-pack"><summary>出发清单 <small id="precount61">${statusText()}</small></summary>${pack('tt')}</details></div>
   <div class="ff-help"><h2>购票常见问题</h2>${ferryFAQ(city,way)}
   <details class="ff-sources"><summary>购票与乘船资料</summary>${sourceRow(references)}</details></div>`
 }
@@ -3214,7 +3635,9 @@ function updateTrip(origin,mode){
       b.textContent=fullName(items,b.dataset.pick)
     })
   }
-  $('ff-route').innerHTML=ferryRoute()
+  const prepOpen=$('ff-route').querySelector('.ff-pack')?.open;
+  $('ff-route').innerHTML=ferryRoute();
+  if(prepOpen)$('ff-route').querySelector('.ff-pack').open=true
 }
 
 function renderTraffic(){
@@ -3231,7 +3654,6 @@ function renderTraffic(){
         ${picks('上岛方式','modeTabs',modeList(),way,'mode')}
       </div>
       <div id="ff-route">${ferryRoute()}</div>
-      <div class="ff-pack"><div class="ff-head"><h2>出发清单</h2>${action('行前提醒 ›',"go('tips')")}</div>${pack('tt')}</div>
     </div>`
 }
 
@@ -3300,6 +3722,7 @@ function pack(prefix){
 }
 function syncPack(){
   stored=!!putStore(storageKey,[...done])
+  if($('precount61'))$('precount61').textContent=statusText();
   for(const id of ['tt-pack','tp-pack']){
     const el=$(id)
     if(!el)continue
@@ -3311,7 +3734,7 @@ function syncPack(){
 }
 function renderTips(){
   $('tips').innerHTML=`<div class="pageintro">
-      <div class="ff-row"><span class="tiny">TRAVEL ESSENTIALS</span>${action('上岛购票 ›',"go('traffic')")}</div>
+      <div class="ff-row"><span class="tiny">TRAVEL ESSENTIALS</span></div>
       <h1>出门前，先看看这几件事</h1>
       <p>想带孩子赶海、出海看渔船收网，还是去外岛看看？点开问题看要准备什么。</p>
       ${action('直接看出发清单 ↓',"document.getElementById('ff-check-heading').scrollIntoView({block:'start'})")}
@@ -3326,7 +3749,7 @@ function renderTips(){
         <p>船票退改请按原购票渠道的通知办理。</p>
         <div class="ff-row">${deskPhone()}${frontLink('前台微信')}</div>
       </div>
-      <div class="ff-actions">${action('挑选客房',"go('rooms')",'secondary')}${action('上岛购票',"go('traffic')",'primary')}</div>
+
     </div>`
 }
 
@@ -3353,11 +3776,365 @@ window.V6Ferry={
 
 
 ;
-startV6()
 
-;(()=>{const control=document.getElementById('pauseSea');if(!control)return;let paused=matchMedia('(prefers-reduced-motion: reduce)').matches;
+;(()=>{const control=document.getElementById('pauseSea');if(!control)return;let paused=true;
 function sync(){control.textContent=paused?'▷':'Ⅱ';control.setAttribute('aria-pressed',String(paused));control.setAttribute('aria-label',paused?'播放海景轮播':'暂停海景轮播')}
 control.addEventListener('click',()=>{paused=!paused;sync()});sync();
 setInterval(()=>{if(!paused&&!document.hidden&&document.body.dataset.page==='home'&&window.scrollY<200&&!document.querySelector('.hero:hover'))moveScene(1)},6500);
 })();
+;
+const links61=document.querySelector('#home .quickLinks');
+const below61=document.querySelector('#home .below-cover');
+function scrollToIsland61(){
+ const header=document.querySelector('#app>header');
+ window.scrollTo({top:links61.getBoundingClientRect().top+window.scrollY-header.offsetHeight,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});
+}
+function openHomeEntry(e){
+ const el=e.target.closest('[data-act]');if(!el)return;
+ const dest=el.dataset.act.split('/')[1];
+ if(dest==='rooms')allLodgings();
+ else if(dest==='spots')V6Guide.spots();
+ else if(dest==='guide')V6Guide.backPlan();
+ else if(dest==='food')V6Food.jump('hotel');
+ else if(dest==='where')V6Food.jump('where');
+ else go(dest);
+}
+links61.addEventListener('click',openHomeEntry);
+below61.addEventListener('click',openHomeEntry);
+document.querySelector('[data-page="home"].nav')?.addEventListener('click',()=>setScene(0));
+;/* Each room owns its own photo index. Only create an adjacent image as a swipe begins. */
+function photoDeck61(container,resolve,media61,caption61) {
+ const positions=new Map();
+ const current=r=>positions.get(r.id)||0;
+ const wrap=(n,count)=>(n%count+count)%count;
+ const arrow=(step,txt)=>'<button class="turn61" type="button" data-step61="'+step+'" aria-label="'+txt+'"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>';
+ function photo(r,action,cl){
+  if(!r.pics.length)return '';
+  const i=current(r),k=r.pics[i],count=r.pics.length,alt=r.label+' · '+(caption61[k]||r.title);
+  return '<div class="deck61" data-deck61="'+esc(r.id)+'"><button class="open61 '+cl+'" type="button" '+action+' aria-label="查看'+esc(r.title)+'，'+esc(alt)+'"><img class="still61" loading="lazy" src="'+media61[k]+'" alt="'+esc(alt)+'" draggable="false"></button>'+
+  '<div class="legend61" aria-hidden="true"><div><b>'+esc(r.label)+'</b><em>'+esc(caption61[k]||'')+'</em></div><output>'+(i+1)+' / '+count+'</output></div>'+
+  (count>1?arrow(-1,'上一张')+arrow(1,'下一张')+'<div class="progress61" aria-hidden="true">'+r.pics.map((v,j)=>'<i class="'+(i===j?'on':'')+'"></i>').join('')+'</div>':'')+'</div>';
+ }
+ function update(box,r,n){
+  if(!box)return;
+  const key=r.pics[n],img=box.querySelector('.still61'),label=r.label+' · '+(caption61[key]||r.title);
+  if(img.getAttribute('src')!==media61[key])img.src=media61[key];
+  img.alt=label;img.parentNode.setAttribute('aria-label','查看'+r.title+'，'+label);
+  box.querySelector('em').textContent=caption61[key]||'';
+  box.querySelector('output').textContent=(n+1)+' / '+r.pics.length;
+  box.querySelectorAll('.progress61 i').forEach((dot,j)=>dot.classList.toggle('on',n===j));
+ }
+ function set(r,n,box){
+  if(!r||!r.pics.length)return;
+  n=wrap(n,r.pics.length);positions.set(r.id,n);
+  update(box||container.querySelector('.deck61[data-deck61="'+CSS.escape(String(r.id))+'"]'),r,n)
+ }
+ const containersAt=el=>el.closest('.deck61');
+ const get=box=>resolve(box.dataset.deck61);
+ let drag,block,timer;
+ function cancelMotion(box){
+  for(const old of box.querySelectorAll('.next61'))old.remove();
+  const live=box.querySelector('.still61');
+  live.getAnimations().forEach(a=>a.cancel());live.style.transform='';
+ }
+ function wipe(){
+  if(drag){cancelMotion(drag.box);drag=null}
+ }
+ function draw(box,r,step,dx){
+  const stage=box.querySelector('.open61'),base=stage.querySelector('.still61');
+  let neighbour=stage.querySelector('.next61');
+  if(!neighbour){neighbour=document.createElement('img');neighbour.className='next61';neighbour.alt='';neighbour.draggable=false;stage.append(neighbour)}
+  if(neighbour.dataset.step!==String(step)){
+    neighbour.dataset.step=String(step);neighbour.src=media61[r.pics[wrap(current(r)+step,r.pics.length)]];
+  }
+  base.style.transform='translate3d('+dx+'px,0,0)';
+  neighbour.style.transform='translate3d('+(step*box.clientWidth+dx)+'px,0,0)';
+ }
+ function move(box,step,dx=0){
+  const r=get(box);if(!r||r.pics.length<2)return;
+  cancelMotion(box);
+  const base=box.querySelector('.still61'),start=step*box.clientWidth+dx;
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches||!base.animate){set(r,current(r)+step,box);return}
+  const old=base.cloneNode();old.alt='';old.className='next61';base.parentElement.append(old);
+  set(r,current(r)+step,box);
+  const ease={duration:230,easing:'cubic-bezier(.21,.68,.26,1)',fill:'both'};
+  const run=(img,a,b)=>img.animate([{transform:'translateX('+a+'px)'},{transform:'translateX('+b+'px)'}],ease);
+  const slide=run(base,start,0);
+  run(old,dx,dx-step*box.clientWidth).onfinish=()=>{old.remove();slide.cancel()};
+ }
+ container.addEventListener('pointerdown',ev=>{
+  if(!ev.isPrimary){wipe();return}
+  const btn=ev.target.closest('.open61');if(!btn||ev.button!==0)return;
+  const box=containersAt(btn),r=get(box);block=null;
+  if(!r||r.pics.length<2)return;
+  cancelMotion(box);
+  drag={box,r,id:ev.pointerId,x:ev.clientX,y:ev.clientY,active:false};
+ });
+ container.addEventListener('pointermove',ev=>{
+  if(!drag||drag.id!==ev.pointerId)return;
+  const dx=ev.clientX-drag.x,dy=ev.clientY-drag.y,box=drag.box;
+  if(!drag.active){
+   if(Math.abs(dy)>9&&Math.abs(dy)>=Math.abs(dx)){wipe();return}
+   if(Math.abs(dx)<9||Math.abs(dx)<1.35*Math.abs(dy))return;
+   drag.active=true;try{box.querySelector('.open61').setPointerCapture(ev.pointerId)}catch{}
+  }
+  draw(box,drag.r,dx<0?1:-1,Math.sign(dx)*Math.min(Math.abs(dx),box.clientWidth));
+ });
+ container.addEventListener('pointerup',ev=>{
+  if(!drag||ev.pointerId!==drag.id)return;
+  const {box,x,y,active}=drag,dx=ev.clientX-x,dy=ev.clientY-y;drag=null;
+  const flip=Math.abs(dx)>35&&Math.abs(dx)>1.3*Math.abs(dy);
+  if(active||flip){
+   block=box;clearTimeout(timer);timer=setTimeout(()=>block=null,410);
+   if(flip)move(box,dx<0?1:-1,Math.sign(dx)*Math.min(Math.abs(dx),box.clientWidth));
+   else cancelMotion(box);
+  }
+ });
+ container.addEventListener('pointercancel',wipe);container.addEventListener('lostpointercapture',wipe);
+ container.addEventListener('click',ev=>{
+  const box=containersAt(ev.target);if(!box)return;
+  if(box===block&&ev.target.closest('.open61')&&ev.detail!==0){ev.preventDefault();ev.stopImmediatePropagation();block=null;return}
+  const turn=ev.target.closest('[data-step61]');if(turn)move(box,Number(turn.dataset.step61));
+ },true);
+ container.addEventListener('keydown',ev=>{
+  const box=containersAt(ev.target);
+  if(!box||!['ArrowLeft','ArrowRight'].includes(ev.key)||get(box).pics.length<2)return;
+  ev.preventDefault();ev.stopPropagation();move(box,ev.key==='ArrowLeft'?-1:1);
+ });
+ return {photo,current,set};
+}
+
+const roomCardRecord61=r=>({id:r.id,label:roomPhotoTitle(r),title:r.title,pics:r.pics});
+const roomDeck61=photoDeck61($('roomList'),key=>roomCardRecord61(lookupRoom(key)),media,captions);
+function cardAlbum61(r){
+ return roomDeck61.photo(roomCardRecord61(r),'onclick="roomDetail('+r.i+')"','listing-photo');
+}
+function cardFacts61(r){
+ if(r.kind!=='room')return r.bath==='无'||r.bath==='需确认'?'':'<p class="bathLine">'+esc(r.bath)+'</p>';
+ const bath=['无','需确认','—'].includes(r.bath)?'':r.bath;
+ const features=[...new Set([...roomSpace(r).split(' · ').filter(t=>!bath?.includes(t)),bath].filter(Boolean))];
+ return features.length?'<div class="feature61">'+features.map(t=>'<span>'+esc(t)+'</span>').join('')+'</div>':'';
+}
+function comparePhotos61(r){
+ if(!r.pics.length)return '<span class="noPic61">暂无照片</span>';
+ const idx=roomDeck61.current(r),key=r.pics[idx];
+ return '<button type="button" class="compare-photo61" onclick="photoZoom(records['+r.i+'].pics,'+idx+',roomPhotoLead(records['+r.i+']))" aria-label="放大'+esc(roomPhotoTitle(r))+'">'+
+  '<img draggable="false" alt="'+esc(captions[key]||r.name)+'" src="'+media[key]+'"><span>'+esc(roomPhotoKind(r))+' · '+r.pics.length+'张</span></button>';
+}
+window.trackDetail61=()=>{
+ const gallery=document.querySelector('#modalBody .galleryV6');
+ if(!gallery||!$('modalBody').querySelector('.detail-title'))return;
+ const key=$('modalBody').querySelector('[data-compare]')?.dataset.compare;
+ const r=records[Number(key)];
+ if(r&&r.pics.join(',')===gallery.dataset.images)roomDeck61.set(roomCardRecord61(r),Number(gallery.dataset.current));
+};
+// Only bottom tab switches restore reading position. Opening a new route or
+// selecting the current tab again still leads to the start of the new view.
+(()=>{
+ const bookmarks=new Map();
+ let restore=null;
+ document.addEventListener('click',event=>{
+  const tab=event.target.closest('nav.bottom [data-page]');
+  if(!tab)return;
+  const now=document.body.dataset.page,to=tab.dataset.page;
+  if(now!==to&&['rooms','guide','traffic','food'].includes(now)){
+   const anchor=now==='rooms'?[...document.querySelectorAll('#roomList .listing')].find(c=>c.getBoundingClientRect().bottom>90):null;
+   bookmarks.set(now,{scroll:scrollY,room:anchor?.dataset.room,top:anchor?.getBoundingClientRect().top,width:innerWidth});
+  }
+  restore=to!==now&&to!=='home'&&!(now==='home'&&['guide','food'].includes(to))?{to,mark:bookmarks.get(to)}:null;
+ },true);
+ window.resumeView61=page=>{
+  const pending=restore;restore=null;
+  if(!pending||pending.to!==page||!pending.mark)return;
+  const {room,scroll,top,width}=pending.mark;
+  const card=room?document.querySelector('#roomList .listing[data-room="'+CSS.escape(room)+'"]'):null;
+  const aligned=card?scrollY+card.getBoundingClientRect().top-top:scroll;
+  const target=width===innerWidth&&Math.abs(aligned-scroll)<10?scroll:aligned;
+  window.scrollTo({top:target,behavior:'instant'});
+ };
+})();
+
+;// Use whole UTC days for the dates selected on this device.
+window.coastCalendar = (() => {
+  const DAY = 86400000;
+  const first = Date.parse(today+'T00:00:00Z') / DAY;
+  const last = Date.UTC(9999, 11, 31) / DAY;
+  const weeks = [...'日一二三四五六'];
+  const date = day => new Date(day * DAY);
+  const iso = day => date(day).toISOString().slice(0, 10);
+  const monthOf = day => date(day).getUTCFullYear() * 12 + date(day).getUTCMonth();
+  const monthStart = index => Date.UTC(Math.floor(index / 12), index % 12, 1) / DAY;
+  const label = day => (date(day).getUTCMonth() + 1) + '月' + date(day).getUTCDate() + '日';
+  const week = day => '周' + weeks[date(day).getUTCDay()];
+  let savedIn = first, savedOut = first + 1;
+  let start, end, month, picking;
+
+  function edit(a, b) {
+    start = a;
+    end = b;
+    month = monthOf(start);
+    picking = 'in';
+  }
+  edit(savedIn, savedOut);
+
+  function summary() {
+    return {
+      in: label(savedIn), out: label(savedOut), n: savedOut - savedIn,
+      original: savedIn === first && savedOut === first + 1,
+      from: iso(savedIn), to: iso(savedOut)
+    };
+  }
+  function short() {
+    return label(savedIn) + ' — ' + label(savedOut) + ' · ' + (savedOut - savedIn) + ' 晚';
+  }
+  function handle(action) {
+    if (action === 'open') edit(savedIn, savedOut);
+    else if (action === 'reset') edit(first, first + 1);
+    else if (action === 'prev' && month > monthOf(first)) month--;
+    else if (action === 'next' && month < monthOf(last)) month++;
+    else if (action === 'in' || action === 'out') {
+      picking = action;
+      month = monthOf(action === 'in' ? start : end ?? start);
+    } else if (/^day-\d{4}-\d{2}-\d{2}$/.test(action)) {
+      const d = Date.parse(action.slice(4) + 'T00:00:00Z') / DAY;
+      if (!Number.isInteger(d) || d < first || d > last || iso(d) !== action.slice(4)) return;
+      if (picking === 'out' && d > start) {
+        end = d;
+        picking = 'in';
+      } else if (d < last) {
+        start = d;
+        end = null;
+        picking = 'out';
+      }
+      month = monthOf(d);
+    } else if (action === 'apply' && end !== null && end > start) {
+      savedIn = start;
+      savedOut = end;
+      return 'apply';
+    }
+  }
+  const icon = d => '<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="' + d + '"/></svg>';
+  function choose(which, day, title) {
+    return '<button type="button" data-act="cal/' + which + '" class="cc-field" aria-pressed="' + (picking === which) + '"><span>' + title + (day == null ? '' : ' · ' + week(day)) + '</span><strong>' + (day == null ? '请选择' : label(day)) + '</strong></button>';
+  }
+  function days() {
+    const a = monthStart(month), b = monthStart(month + 1);
+    let body = '<span aria-hidden="true"></span>'.repeat(date(a).getUTCDay());
+    for (let d = a; d < b; d++) {
+      const from = d === start, to = d === end;
+      const inRange = end != null && d >= start && d <= end;
+      const state = from ? '，入住' : to ? '，离店' : inRange ? '，住宿期间' : '';
+      const cl = 'cc-day' + (inRange ? ' cc-range' : '') + (from ? ' cc-from' : to ? ' cc-to' : '');
+      const disabled = d < first || (d === last && picking !== 'out');
+      const name = date(d).getUTCFullYear() + '年' + label(d) + ' ' + week(d) + state;
+      body += '<button type="button" class="' + cl + '" aria-label="' + name + '" data-act="cal/day-' + iso(d) + '"' + (disabled ? ' disabled' : '') + '><span>' + (d - a + 1) + '</span></button>';
+    }
+    return body;
+  }
+  function html() {
+    return '<section class="cc-cal">' +
+      '<div class="cc-top"><h2 id="sheetTitle">选择日期</h2><button type="button" data-act="close" aria-label="关闭日期选择">' + icon('M6 6l12 12M18 6L6 18') + '</button></div>' +
+      '<div class="cc-stay" aria-live="polite">' + choose('in', start, '入住') +
+      '<span>' + (end === null ? '至' : '共 ' + (end - start) + ' 晚') + '</span>' + choose('out', end, '离店') + '</div>' +
+      '<div class="cc-month"><button type="button" data-act="cal/prev" aria-label="上个月"' + (month === monthOf(first) ? ' disabled' : '') + '>' + icon('M15 5l-7 7 7 7') + '</button>' +
+      '<strong aria-live="polite">' + Math.floor(month / 12) + ' 年 ' + (month % 12 + 1) + ' 月</strong>' +
+      '<button type="button" data-act="cal/next" aria-label="下个月"' + (month === monthOf(last) ? ' disabled' : '') + '>' + icon('M9 5l7 7-7 7') + '</button></div>' +
+      '<div class="cc-week" aria-hidden="true">' + weeks.map(w => '<span>' + w + '</span>').join('') + '</div>' +
+      '<div class="cc-days">' + days() + '</div>' +
+      '<div class="cc-actions">' +
+      '<button type="button" data-act="cal/apply"' + (end === null ? ' disabled' : '') + '>' + (end === null ? '请选择离店日期' : '应用日期') + '</button></div>' +
+      '</section>';
+  }
+  function adopt(from,to) {
+    const a=Date.parse(from+'T00:00:00Z')/DAY,b=Date.parse(to+'T00:00:00Z')/DAY;
+    if(Number.isInteger(a)&&Number.isInteger(b)&&a>=first&&b<=last&&a<b){
+      savedIn=a;savedOut=b;edit(a,b);
+    }
+  }
+  return {html, handle, summary, short, adopt};
+})();
+
+;/* Reuse the booking calendar's date arithmetic. Keep guests local until confirmation. */
+(() => {
+  const calendar = window.coastCalendar;
+  if (!calendar) return;
+
+  function guestInput(key, id, label) {
+    const control = document.createElement('div');
+    control.className = 'stay-guest';
+    control.innerHTML = '<label for="' + id + '">' + label + '</label>' +
+      '<button type="button" aria-label="减少' + label + '" data-guest="' + key + '" data-step="-1">−</button>' +
+      '<button type="button" aria-label="增加' + label + '" data-guest="' + key + '" data-step="1">＋</button>';
+    const source = $(key);
+    const select = source.cloneNode(true);
+    select.id = id;
+    select.value = source.value;
+    control.insertBefore(select, control.lastElementChild);
+    const minus = control.firstElementChild.nextElementSibling;
+    const plus = control.lastElementChild;
+    const sync = () => {
+      minus.disabled = select.selectedIndex === 0;
+      plus.disabled = select.selectedIndex === select.options.length - 1;
+    };
+    select.onchange = sync;
+    for (const button of [minus, plus]) {
+      button.onclick = () => {
+        select.selectedIndex += Number(button.dataset.step);
+        sync();
+      };
+    }
+    sync();
+    return control;
+  }
+
+  window.editStay = function editStay61() {
+    const initial = currentStay();
+    // Seed only the calendar's draft. Closing the sheet never commits a partial range.
+    calendar.handle('open');
+    calendar.handle('day-' + initial.in);
+    calendar.handle('day-' + initial.out);
+    calendar.handle('in');
+
+    showSheet('YOUR STAY', '<div id="stay61">' +
+      '<h2>哪天到岛上？</h2><div class="stay-calendar"></div>' +
+      '<div class="stay-guests"></div>' +
+      '<p class="stay-hint">日期与人数会带入新的询房消息。房态和可住人数需由前台确认。</p>' +
+      '<div class="stay-actions"><button type="button" class="primary" data-act="cal/apply">确认日期与人数</button></div></div>');
+
+    const root = $('stay61');
+    const body = root.querySelector('.stay-calendar');
+    const done = root.querySelector('.stay-actions button');
+    root.querySelector('.stay-guests').append(
+      guestInput('adults', 'newAdults', '成人'),
+      guestInput('children', 'newChildren', '儿童')
+    );
+
+    function update() {
+      const template = document.createElement('template');
+      template.innerHTML = calendar.html();
+      const cal = template.content.querySelector('.cc-cal');
+      done.disabled = cal.querySelector('[data-act="cal/apply"]').disabled;
+      done.textContent = done.disabled ? '请选择离店日期' : '确认日期与人数';
+      cal.querySelectorAll('.cc-top, .cc-note, .cc-actions').forEach(el => el.remove());
+      body.replaceChildren(cal);
+    }
+    body.addEventListener('click', event => {
+      const action = event.target.closest('button[data-act]')?.dataset.act;
+      if (!action?.startsWith('cal/')) return;
+      calendar.handle(action.slice(4));
+      update();
+      if (event.detail === 0) body.querySelector('[data-act="' + action + '"]')?.focus({preventScroll: true});
+    });
+    done.onclick = () => {
+      if (calendar.handle('apply') !== 'apply') return;
+      const {from, to} = calendar.summary();
+      const next = {in: from, out: to, adults: $('newAdults').value, children: $('newChildren').value};
+      setStay(next);
+      putStore('xihui51-dates', next);
+      closeModal();
+    };
+    update();
+  };
+})();
+;startV6();
 </script></body></html>
